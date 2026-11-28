@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-11-28T07:07:06.206Z",
+  "generatedAt": "2026-11-28T19:45:36.920Z",
   "items": [
+    {
+      "id": "google-enhances-its-open-source-maxtext-training-framework-for-l",
+      "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-11-28T16:00:00.000Z",
+      "summaryShort": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training. To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies in",
+      "tags": [
+        "Cloud"
+      ]
+    },
+    {
+      "id": "anthropic-introduces-claude-ship-to-review-fix-and-approve-pull-",
+      "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-11-28T10:08:00.000Z",
+      "summaryShort": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy. Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "aws-introduces-centralized-workforce-access-to-iam-roles-across-",
+      "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-11-28T07:57:00.000Z",
+      "summaryShort": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts. AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust po",
+      "tags": [
+        "Engineering"
+      ]
+    },
     {
       "id": "azure-ai-gateway-reaches-general-availability-as-a-standalone-se",
       "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
@@ -24,69 +57,36 @@
       ]
     },
     {
-      "id": "netflix-builds-quasar-to-measure-the-blast-radius-of-library-api",
-      "title": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-27T14:35:00.000Z",
-      "summaryShort": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes. Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "grafana-begins-its-biggest-ui-refresh-since-version-7",
-      "title": "Grafana Begins Its Biggest UI Refresh Since Version 7",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/11/grfana-ui-refresh/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-27T12:00:00.000Z",
-      "summaryShort": "Grafana Begins Its Biggest UI Refresh Since Version 7. Grafana Labs has introduced the first phase of its biggest visual refresh since Grafana 7, bringing updated themes, more consistent interface components, and improved visual hierarchy t",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "presentation-from-fan-out-to-fast-sub-100ms-api-design-in-distri",
-      "title": "Presentation: From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-27T11:00:00.000Z",
-      "summaryShort": "Presentation: From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems. Saranya Vedagiri explains how to design resilient, low-latency distributed APIs under 100ms.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "id": "openai-s-new-countersuit-accuses-apple-of-unlawfully-pressuring-",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "publishedAt": "2026-11-26T20:03:54.000Z",
-      "summaryShort": "Nvidia hits pause on chip shipments to Southeast Asia. Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S.",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "summaryShort": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’. After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "this-new-sports-app-is-designed-specifically-for-women-s-sports",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "publishedAt": "2026-11-28T16:43:39.000Z",
+      "summaryShort": "This new sports app is designed specifically for women’s sports. A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "sakana-ai-s-ceo-says-its-homegrown-models-are-about-more-than-ja",
+      "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "summaryShort": "Sakana AI's CEO says its homegrown models are about more than Japan's national security. Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
       "tags": [
         "AI"
-      ]
-    },
-    {
-      "id": "is-alice-huang-a-spy-or-not",
-      "title": "Is Alice Huang a spy or not?",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-      "publishedAt": "2026-11-26T20:00:00.000Z",
-      "summaryShort": "Is Alice Huang a spy or not?. The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "x-finally-gets-parental-controls-after-20-years",
-      "title": "X finally gets parental controls after 20 years",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-      "publishedAt": "2026-11-26T19:31:50.000Z",
-      "summaryShort": "X finally gets parental controls after 20 years. Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
-      "tags": [
-        "Engineering"
       ]
     }
   ]
