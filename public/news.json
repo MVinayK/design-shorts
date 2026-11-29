@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:45:36.920Z",
+  "generatedAt": "2026-11-29T06:39:14.286Z",
   "items": [
     {
       "id": "google-enhances-its-open-source-maxtext-training-framework-for-l",
@@ -57,6 +57,28 @@
       ]
     },
     {
+      "id": "iran-reportedly-used-starlink-in-military-operations-against-u-s",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "publishedAt": "2026-11-28T22:28:01.000Z",
+      "summaryShort": "Iran reportedly used Starlink in military operations against U.S.. Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "summaryShort": "Anthropic denies that Claude is ‘trained to sabotage work’. Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
       "id": "openai-s-new-countersuit-accuses-apple-of-unlawfully-pressuring-",
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "sourceName": "TechCrunch",
@@ -65,28 +87,6 @@
       "summaryShort": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’. After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
       "tags": [
         "Engineering"
-      ]
-    },
-    {
-      "id": "this-new-sports-app-is-designed-specifically-for-women-s-sports",
-      "title": "This new sports app is designed specifically for women’s sports",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "publishedAt": "2026-11-28T16:43:39.000Z",
-      "summaryShort": "This new sports app is designed specifically for women’s sports. A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "sakana-ai-s-ceo-says-its-homegrown-models-are-about-more-than-ja",
-      "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "publishedAt": "2026-11-28T14:00:00.000Z",
-      "summaryShort": "Sakana AI's CEO says its homegrown models are about more than Japan's national security. Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "tags": [
-        "AI"
       ]
     }
   ]
