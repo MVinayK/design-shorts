@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-11-29T20:11:52.238Z",
+  "generatedAt": "2026-11-30T07:20:35.144Z",
   "items": [
+    {
+      "id": "next-js-16-4-makes-cache-components-the-recommended-default-with",
+      "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-11-30T06:46:00.000Z",
+      "summaryShort": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs. Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them.",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "microsoft-foundry-adds-an-optimization-loop-for-production-agent",
+      "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-11-30T06:31:00.000Z",
+      "summaryShort": "Microsoft Foundry Adds an Optimization Loop for Production Agents. Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks",
+      "tags": [
+        "AI"
+      ]
+    },
     {
       "id": "pinecone-introduces-open-source-vector-search-extension-for-post",
       "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
@@ -35,58 +57,37 @@
       ]
     },
     {
-      "id": "aws-introduces-centralized-workforce-access-to-iam-roles-across-",
-      "title": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-28T07:57:00.000Z",
-      "summaryShort": "AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts. AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust po",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "azure-ai-gateway-reaches-general-availability-as-a-standalone-se",
-      "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-28T06:47:00.000Z",
-      "summaryShort": "Azure AI Gateway Reaches General Availability as a Standalone Service. Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "spacex-denies-that-starlink-was-used-by-iranian-military-against",
-      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "id": "india-s-astrobase-raises-75m-to-build-spacex-style-reusable-rock",
+      "title": "India's Astrobase raises $75M to build SpaceX-style reusable rockets",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "publishedAt": "2026-11-29T19:46:59.000Z",
-      "summaryShort": "SpaceX denies that Starlink was used by Iranian military against U.S.. Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "summaryShort": "India's Astrobase raises $75M to build SpaceX-style reusable rockets. The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "trump-backed-crypto-token-takes-another-dive",
-      "title": "Trump-backed crypto token takes another dive",
+      "id": "from-smart-contact-lenses-to-smart-bandages-tech-is-getting-clos",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-      "publishedAt": "2026-11-29T18:38:49.000Z",
-      "summaryShort": "Trump-backed crypto token takes another dive. The WLFI token has fallen more than 90% from its all-time high.",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "publishedAt": "2026-11-29T21:54:57.000Z",
+      "summaryShort": "From smart contact lenses to smart bandages, tech is getting closer to the human body. Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "quieton-4-noise-cancellation-buds-work-well-in-india-s-loud-surr",
-      "title": "QuietOn 4 noise cancellation buds work well in India's loud surroundings, but I have one big gripe",
+      "id": "whatever-you-do-with-ai-don-t-use-it-to-secretly-record-your-dat",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
-      "publishedAt": "2026-11-29T18:00:00.000Z",
-      "summaryShort": "QuietOn 4 noise cancellation buds work well in India's loud surroundings, but I have one big gripe. At over $300, the QuietOn are a pricey purchase.",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "publishedAt": "2026-11-29T21:29:31.000Z",
+      "summaryShort": "Whatever you do with AI, don’t use it to secretly record your dates. A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
       "tags": [
-        "Engineering"
+        "AI",
+        "Architecture"
       ]
     }
   ]
