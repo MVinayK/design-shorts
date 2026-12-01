@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-11-30T07:20:35.144Z",
+  "generatedAt": "2026-12-01T01:32:12.940Z",
   "items": [
+    {
+      "id": "cncf-accepts-kuberay-as-a-sandbox-project",
+      "title": "CNCF Accepts KubeRay as a Sandbox Project",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-11-30T22:51:00.000Z",
+      "summaryShort": "CNCF Accepts KubeRay as a Sandbox Project. CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "java-news-roundup-quarkus-4-0-hibernate-reactive-5-apache-juneau",
+      "title": "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "summaryShort": "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J. This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "doordash-cuts-llm-search-costs-by-98-by-decoupling-retrieval-fro",
+      "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-11-30T14:55:00.000Z",
+      "summaryShort": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning. DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "podcast-do-functional-programming-and-agents-play-well-together-",
+      "title": "Podcast: Do Functional Programming and Agents Play Well Together Towards Improved Code Quality and Testing?",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/podcasts/improved-code-quality-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-11-30T11:00:00.000Z",
+      "summaryShort": "Podcast: Do Functional Programming and Agents Play Well Together Towards Improved Code Quality and Testing?. In this episode, Uberto Barbini discusses how clean functional programming can help AI Agents to generate better code.",
+      "tags": [
+        "AI"
+      ]
+    },
     {
       "id": "next-js-16-4-makes-cache-components-the-recommended-default-with",
       "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
@@ -13,81 +57,36 @@
       ]
     },
     {
-      "id": "microsoft-foundry-adds-an-optimization-loop-for-production-agent",
-      "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-30T06:31:00.000Z",
-      "summaryShort": "Microsoft Foundry Adds an Optimization Loop for Production Agents. Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks",
+      "id": "allstate-s-tech-outage-enters-second-week-as-some-systems-come-b",
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "publishedAt": "2026-11-30T23:27:25.000Z",
+      "summaryShort": "Allstate’s tech outage enters second week as some systems come back online. Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "nine-european-gadgets-worth-gifting-this-holiday-season",
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "publishedAt": "2026-11-30T22:40:40.000Z",
+      "summaryShort": "Nine European gadgets worth gifting this holiday season. While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "openai-echoes-anthropic-s-call-to-pace-ai-minus-the-details",
+      "title": "OpenAI echoes Anthropic's call to pace AI, minus the details",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "publishedAt": "2026-11-30T21:17:40.000Z",
+      "summaryShort": "OpenAI echoes Anthropic's call to pace AI, minus the details. A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role o",
       "tags": [
         "AI"
-      ]
-    },
-    {
-      "id": "pinecone-introduces-open-source-vector-search-extension-for-post",
-      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-29T08:08:00.000Z",
-      "summaryShort": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL. Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "google-enhances-its-open-source-maxtext-training-framework-for-l",
-      "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-28T16:00:00.000Z",
-      "summaryShort": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training. To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies in",
-      "tags": [
-        "Cloud"
-      ]
-    },
-    {
-      "id": "anthropic-introduces-claude-ship-to-review-fix-and-approve-pull-",
-      "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-28T10:08:00.000Z",
-      "summaryShort": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy. Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "india-s-astrobase-raises-75m-to-build-spacex-style-reusable-rock",
-      "title": "India's Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "summaryShort": "India's Astrobase raises $75M to build SpaceX-style reusable rockets. The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "from-smart-contact-lenses-to-smart-bandages-tech-is-getting-clos",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "publishedAt": "2026-11-29T21:54:57.000Z",
-      "summaryShort": "From smart contact lenses to smart bandages, tech is getting closer to the human body. Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "whatever-you-do-with-ai-don-t-use-it-to-secretly-record-your-dat",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "publishedAt": "2026-11-29T21:29:31.000Z",
-      "summaryShort": "Whatever you do with AI, don’t use it to secretly record your dates. A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "tags": [
-        "AI",
-        "Architecture"
       ]
     }
   ]
