@@ -1,92 +1,93 @@
 {
-  "generatedAt": "2026-12-01T01:32:12.940Z",
+  "generatedAt": "2026-12-02T10:29:05.615Z",
   "items": [
     {
-      "id": "cncf-accepts-kuberay-as-a-sandbox-project",
-      "title": "CNCF Accepts KubeRay as a Sandbox Project",
+      "id": "cloudflare-open-sources-its-kitesurf-browser-engine-for-ai-agent",
+      "title": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-30T22:51:00.000Z",
-      "summaryShort": "CNCF Accepts KubeRay as a Sandbox Project. CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-02T09:25:00.000Z",
+      "summaryShort": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents. Cloudflare has published Kitesurf, its Rust-and-WebAssembly browser engine for AI agents, on GitHub under Apache 2.0, three months after promising to.",
       "tags": [
-        "Engineering"
+        "AI",
+        "Cloud"
       ]
     },
     {
-      "id": "java-news-roundup-quarkus-4-0-hibernate-reactive-5-apache-juneau",
-      "title": "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J",
+      "id": "article-cost-and-latency-budgets-for-mobile-ai-features-what-run",
+      "title": "Article: Cost and Latency Budgets for Mobile AI Features: What Runs On-Device and What You Pay For",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "summaryShort": "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J. This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "doordash-cuts-llm-search-costs-by-98-by-decoupling-retrieval-fro",
-      "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-30T14:55:00.000Z",
-      "summaryShort": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning. DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "podcast-do-functional-programming-and-agents-play-well-together-",
-      "title": "Podcast: Do Functional Programming and Agents Play Well Together Towards Improved Code Quality and Testing?",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/podcasts/improved-code-quality-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-30T11:00:00.000Z",
-      "summaryShort": "Podcast: Do Functional Programming and Agents Play Well Together Towards Improved Code Quality and Testing?. In this episode, Uberto Barbini discusses how clean functional programming can help AI Agents to generate better code.",
+      "sourceUrl": "https://www.infoq.com/articles/mobile-ai-cost-latency-budgets/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-02T09:00:00.000Z",
+      "summaryShort": "Article: Cost and Latency Budgets for Mobile AI Features: What Runs On-Device and What You Pay For. The mobile industry spent a decade treating serving cost as a rounding error and engagement as the metric that matters.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "next-js-16-4-makes-cache-components-the-recommended-default-with",
-      "title": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs",
+      "id": "aws-strands-team-open-sources-factory-agents-for-autonomously-dr",
+      "title": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-11-30T06:46:00.000Z",
-      "summaryShort": "Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs. Next.js 16.4, released October 6, 2026, recommends Cache Components as the default for all apps, with Next.js 17 planned to adopt them.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "allstate-s-tech-outage-enters-second-week-as-some-systems-come-b",
-      "title": "Allstate’s tech outage enters second week as some systems come back online",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
-      "publishedAt": "2026-11-30T23:27:25.000Z",
-      "summaryShort": "Allstate’s tech outage enters second week as some systems come back online. Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-01T19:50:00.000Z",
+      "summaryShort": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work. AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "nine-european-gadgets-worth-gifting-this-holiday-season",
-      "title": "Nine European gadgets worth gifting this holiday season",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
-      "publishedAt": "2026-11-30T22:40:40.000Z",
-      "summaryShort": "Nine European gadgets worth gifting this holiday season. While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "openai-echoes-anthropic-s-call-to-pace-ai-minus-the-details",
-      "title": "OpenAI echoes Anthropic's call to pace AI, minus the details",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "publishedAt": "2026-11-30T21:17:40.000Z",
-      "summaryShort": "OpenAI echoes Anthropic's call to pace AI, minus the details. A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role o",
+      "id": "qcon-san-francisco-2026-kent-beck-on-features-with-futures",
+      "title": "QCon San Francisco 2026: Kent Beck on Features With Futures",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-01T13:20:00.000Z",
+      "summaryShort": "QCon San Francisco 2026: Kent Beck on Features With Futures. Kent Beck argued at QCon San Francisco 2026 that AI coding tools consume future development options faster than earlier methods.",
       "tags": [
         "AI"
+      ]
+    },
+    {
+      "id": "optimizely-supply-chain-attack-delivers-malware-through-websites",
+      "title": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "summaryShort": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands. Some of the world's largest organisations have unknowingly been distributing malware to their website visitors after attackers compromised JavaScript d",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "europe-s-planet-a-looks-beyond-climate-tech-with-new-215m-fund",
+      "title": "Europe's Planet A looks beyond climate tech with new $215M fund",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+      "publishedAt": "2026-12-02T07:00:00.000Z",
+      "summaryShort": "Europe's Planet A looks beyond climate tech with new $215M fund. Planet A is no longer a climate-specific fund.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "the-unfolding-jensen-huang-scandal-a-timeline",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "publishedAt": "2026-12-01T23:45:58.000Z",
+      "summaryShort": "The unfolding Jensen Huang scandal: a timeline. Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "publishedAt": "2026-12-01T23:25:16.000Z",
+      "summaryShort": "You can now use Claude by talking to your Apple Watch. A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "tags": [
+        "Engineering"
       ]
     }
   ]
