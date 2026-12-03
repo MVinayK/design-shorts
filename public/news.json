@@ -1,91 +1,91 @@
 {
-  "generatedAt": "2026-12-02T10:29:05.615Z",
+  "generatedAt": "2026-12-03T14:48:32.340Z",
   "items": [
     {
-      "id": "cloudflare-open-sources-its-kitesurf-browser-engine-for-ai-agent",
-      "title": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
+      "id": "digitalocean-microvms-simplify-agentic-workflows-with-isolated-r",
+      "title": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-02T09:25:00.000Z",
-      "summaryShort": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents. Cloudflare has published Kitesurf, its Rust-and-WebAssembly browser engine for AI agents, on GitHub under Apache 2.0, three months after promising to.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-03T13:00:00.000Z",
+      "summaryShort": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines. DigitalOcean MicroVMs, now generally available, provide fast, isolated, on-demand virtual machines designed for AI agents, coding platforms, and oth",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "looks-good-to-me-why-judging-ai-output-takes-knowledge-of-your-o",
+      "title": "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-03T11:38:00.000Z",
+      "summaryShort": "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own. Critical thinking about AI output depends on strong long-term memory links; offloading something to generative AI builds no links.",
       "tags": [
         "AI",
-        "Cloud"
+        "Architecture"
       ]
     },
     {
-      "id": "article-cost-and-latency-budgets-for-mobile-ai-features-what-run",
-      "title": "Article: Cost and Latency Budgets for Mobile AI Features: What Runs On-Device and What You Pay For",
+      "id": "article-beyond-pass-rate-scoring-ai-test-automation-on-reliabili",
+      "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/articles/mobile-ai-cost-latency-budgets/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-02T09:00:00.000Z",
-      "summaryShort": "Article: Cost and Latency Budgets for Mobile AI Features: What Runs On-Device and What You Pay For. The mobile industry spent a decade treating serving cost as a rounding error and engagement as the metric that matters.",
+      "sourceUrl": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-03T09:00:00.000Z",
+      "summaryShort": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent. PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matchi",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "aws-strands-team-open-sources-factory-agents-for-autonomously-dr",
-      "title": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
+      "id": "aws-context-goes-generally-available-with-free-shared-graphs-for",
+      "title": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-01T19:50:00.000Z",
-      "summaryShort": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work. AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-02T18:14:00.000Z",
+      "summaryShort": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents. AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization’s data, terms, and rules relate so agents ca",
+      "tags": [
+        "Databases"
+      ]
+    },
+    {
+      "id": "datadog-state-of-java-report",
+      "title": "Datadog State of Java Report",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "summaryShort": "Datadog State of Java Report. Datadog, a leading observability company, have released a detailed report on the state of the Java ecosystem.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "qcon-san-francisco-2026-kent-beck-on-features-with-futures",
-      "title": "QCon San Francisco 2026: Kent Beck on Features With Futures",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-01T13:20:00.000Z",
-      "summaryShort": "QCon San Francisco 2026: Kent Beck on Features With Futures. Kent Beck argued at QCon San Francisco 2026 that AI coding tools consume future development options faster than earlier methods.",
+      "id": "amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpr",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "publishedAt": "2026-12-03T14:20:33.000Z",
+      "summaryShort": "Amid reorganization, Automattic buys an AI design tool for WordPress. Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "optimizely-supply-chain-attack-delivers-malware-through-websites",
-      "title": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-01T12:00:00.000Z",
-      "summaryShort": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands. Some of the world's largest organisations have unknowingly been distributing malware to their website visitors after attackers compromised JavaScript d",
+      "id": "ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-",
+      "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
+      "publishedAt": "2026-12-03T14:09:00.000Z",
+      "summaryShort": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck. Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "europe-s-planet-a-looks-beyond-climate-tech-with-new-215m-fund",
-      "title": "Europe's Planet A looks beyond climate tech with new $215M fund",
+      "id": "flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elekt",
+      "title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
-      "publishedAt": "2026-12-02T07:00:00.000Z",
-      "summaryShort": "Europe's Planet A looks beyond climate tech with new $215M fund. Planet A is no longer a climate-specific fund.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "the-unfolding-jensen-huang-scandal-a-timeline",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "publishedAt": "2026-12-01T23:45:58.000Z",
-      "summaryShort": "The unfolding Jensen Huang scandal: a timeline. Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "you-can-now-use-claude-by-talking-to-your-apple-watch",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "publishedAt": "2026-12-01T23:25:16.000Z",
-      "summaryShort": "You can now use Claude by talking to your Apple Watch. A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "summaryShort": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health. Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months.",
       "tags": [
         "Engineering"
       ]
