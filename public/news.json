@@ -1,91 +1,91 @@
 {
-  "generatedAt": "2026-12-03T14:48:32.340Z",
+  "generatedAt": "2026-12-04T13:15:24.652Z",
   "items": [
     {
-      "id": "digitalocean-microvms-simplify-agentic-workflows-with-isolated-r",
-      "title": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
+      "id": "circleci-expands-smarter-testing-to-reduce-ci-cd-costs-and-accel",
+      "title": "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-03T13:00:00.000Z",
-      "summaryShort": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines. DigitalOcean MicroVMs, now generally available, provide fast, isolated, on-demand virtual machines designed for AI agents, coding platforms, and oth",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "summaryShort": "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development. CircleCI is expanding its Smarter Testing capabilities to help engineering teams reduce CI/CD pipeline times and compute costs as AI coding agents ",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "looks-good-to-me-why-judging-ai-output-takes-knowledge-of-your-o",
-      "title": "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own",
+      "id": "aws-introduces-greenlight-to-draft-and-formally-verify-policies-",
+      "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-03T11:38:00.000Z",
-      "summaryShort": "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own. Critical thinking about AI output depends on strong long-term memory links; offloading something to generative AI builds no links.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-04T10:33:00.000Z",
+      "summaryShort": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents. AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved pol",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "presentation-the-hidden-power-of-boring-problems",
+      "title": "Presentation: The Hidden Power of Boring Problems",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-04T08:20:00.000Z",
+      "summaryShort": "Presentation: The Hidden Power of Boring Problems. Yinka Omole discusses why predictions of programming's demise miss the mark.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "azure-horizondb-reaches-general-availability-with-vector-search-",
+      "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-04T08:13:00.000Z",
+      "summaryShort": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ. Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regi",
       "tags": [
         "AI",
-        "Architecture"
-      ]
-    },
-    {
-      "id": "article-beyond-pass-rate-scoring-ai-test-automation-on-reliabili",
-      "title": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-03T09:00:00.000Z",
-      "summaryShort": "Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent. PRISM scores AI test automation across three dimensions - reliability (timing), perception (engaging the right control) and intent (verdict matchi",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "aws-context-goes-generally-available-with-free-shared-graphs-for",
-      "title": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-02T18:14:00.000Z",
-      "summaryShort": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents. AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization’s data, terms, and rules relate so agents ca",
-      "tags": [
         "Databases"
       ]
     },
     {
-      "id": "datadog-state-of-java-report",
-      "title": "Datadog State of Java Report",
+      "id": "devframe-a-framework-neutral-foundation-for-pluggable-devtools",
+      "title": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-02T16:00:00.000Z",
-      "summaryShort": "Datadog State of Java Report. Datadog, a leading observability company, have released a detailed report on the state of the Java ecosystem.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-03T18:44:00.000Z",
+      "summaryShort": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools. Anthony Fu has introduced Devframe, a framework-neutral foundation for defining a devtool once and delivering it through adapters such as a CLI, Vite DevTools plugin, MCP serv",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpr",
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "id": "the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "publishedAt": "2026-12-03T14:20:33.000Z",
-      "summaryShort": "Amid reorganization, Automattic buys an AI design tool for WordPress. Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "publishedAt": "2026-12-04T13:00:00.000Z",
+      "summaryShort": "The biggest obstacle to runaway AI is paying for compute. A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-",
-      "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
+      "id": "a-former-textile-factory-in-lithuania-aims-to-become-europe-s-la",
+      "title": "A former textile factory in Lithuania aims to become Europe's largest tech campus",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
-      "publishedAt": "2026-12-03T14:09:00.000Z",
-      "summaryShort": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck. Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "publishedAt": "2026-12-04T08:50:43.000Z",
+      "summaryShort": "A former textile factory in Lithuania aims to become Europe's largest tech campus. Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling u",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elekt",
-      "title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
+      "id": "t-rowe-price-raises-880m-for-late-stage-startups",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "summaryShort": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health. Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months.",
+      "sourceUrl": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "publishedAt": "2026-12-04T00:38:56.000Z",
+      "summaryShort": "T. Rowe Price raises $880M for late-stage startups.",
       "tags": [
         "Engineering"
       ]
