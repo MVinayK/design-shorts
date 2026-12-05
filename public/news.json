@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-05T06:56:53.549Z",
+  "generatedAt": "2026-12-05T20:08:34.950Z",
   "items": [
+    {
+      "id": "google-open-sources-abfs-to-accelerate-development-in-large-git-",
+      "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "summaryShort": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories. Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build time",
+      "tags": [
+        "Engineering"
+      ]
+    },
     {
       "id": "cloudflare-adopts-quepaxa-a-leaderless-consensus-algorithm",
       "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
@@ -46,45 +57,34 @@
       ]
     },
     {
-      "id": "aws-introduces-greenlight-to-draft-and-formally-verify-policies-",
-      "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-04T10:33:00.000Z",
-      "summaryShort": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents. AWS has put Greenlight into preview, a service that drafts agent rules from documents and traces, checks them with automated reasoning, and enforces approved pol",
+      "id": "youtube-says-it-s-cutting-off-fully-ai-tracks-from-subscription-",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "summaryShort": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts. YouTube stopped short of removing or fully demonetizing AI-generated music.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-co",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "id": "xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "publishedAt": "2026-12-05T01:29:08.000Z",
-      "summaryShort": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues. Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "publishedAt": "2026-12-05T17:00:00.000Z",
+      "summaryShort": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package. The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projec",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "openai-s-annualized-revenue-reportedly-hovers-at-50b",
-      "title": "OpenAI's annualized revenue reportedly hovers at $50B",
+      "id": "jensen-huang-does-not-recall",
+      "title": "Jensen Huang does not recall",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "publishedAt": "2026-12-05T00:14:47.000Z",
-      "summaryShort": "OpenAI's annualized revenue reportedly hovers at $50B. Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun",
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "publishedAt": "2026-12-04T22:22:13.000Z",
-      "summaryShort": "Yo is back to remind us of a time when the internet was fun. Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "summaryShort": "Jensen Huang does not recall. Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
       "tags": [
         "Engineering"
       ]
