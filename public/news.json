@@ -1,6 +1,39 @@
 {
-  "generatedAt": "2026-12-04T13:15:24.652Z",
+  "generatedAt": "2026-12-05T06:56:53.549Z",
   "items": [
+    {
+      "id": "cloudflare-adopts-quepaxa-a-leaderless-consensus-algorithm",
+      "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-05T05:42:00.000Z",
+      "summaryShort": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm. Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader.",
+      "tags": [
+        "Cloud"
+      ]
+    },
+    {
+      "id": "firefox-159-enables-css-scroll-driven-animations-completing-base",
+      "title": "Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-04T15:41:00.000Z",
+      "summaryShort": "Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers. Firefox 159, released 27 October 2026, enables CSS scroll-driven animations by default.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "uber-autoclean-removes-1-million-lines-of-stale-code-and-16-000-",
+      "title": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-04T14:33:00.000Z",
+      "summaryShort": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags. Uber's AutoClean system has removed more than 16,000 stale feature flags and over 1 million lines of code across its monorepositories.",
+      "tags": [
+        "AI"
+      ]
+    },
     {
       "id": "circleci-expands-smarter-testing-to-reduce-ci-cd-costs-and-accel",
       "title": "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development",
@@ -24,68 +57,34 @@
       ]
     },
     {
-      "id": "presentation-the-hidden-power-of-boring-problems",
-      "title": "Presentation: The Hidden Power of Boring Problems",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-04T08:20:00.000Z",
-      "summaryShort": "Presentation: The Hidden Power of Boring Problems. Yinka Omole discusses why predictions of programming's demise miss the mark.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "azure-horizondb-reaches-general-availability-with-vector-search-",
-      "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-04T08:13:00.000Z",
-      "summaryShort": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ. Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regi",
-      "tags": [
-        "AI",
-        "Databases"
-      ]
-    },
-    {
-      "id": "devframe-a-framework-neutral-foundation-for-pluggable-devtools",
-      "title": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-03T18:44:00.000Z",
-      "summaryShort": "Devframe: a Framework-Neutral Foundation for Pluggable DevTools. Anthony Fu has introduced Devframe, a framework-neutral foundation for defining a devtool once and delivering it through adapters such as a CLI, Vite DevTools plugin, MCP serv",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "id": "in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-co",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "publishedAt": "2026-12-04T13:00:00.000Z",
-      "summaryShort": "The biggest obstacle to runaway AI is paying for compute. A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "publishedAt": "2026-12-05T01:29:08.000Z",
+      "summaryShort": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues. Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "openai-s-annualized-revenue-reportedly-hovers-at-50b",
+      "title": "OpenAI's annualized revenue reportedly hovers at $50B",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "summaryShort": "OpenAI's annualized revenue reportedly hovers at $50B. Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "a-former-textile-factory-in-lithuania-aims-to-become-europe-s-la",
-      "title": "A former textile factory in Lithuania aims to become Europe's largest tech campus",
+      "id": "yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun",
+      "title": "Yo is back to remind us of a time when the internet was fun",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-      "publishedAt": "2026-12-04T08:50:43.000Z",
-      "summaryShort": "A former textile factory in Lithuania aims to become Europe's largest tech campus. Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling u",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "t-rowe-price-raises-880m-for-late-stage-startups",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "publishedAt": "2026-12-04T00:38:56.000Z",
-      "summaryShort": "T. Rowe Price raises $880M for late-stage startups.",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "publishedAt": "2026-12-04T22:22:13.000Z",
+      "summaryShort": "Yo is back to remind us of a time when the internet was fun. Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
       "tags": [
         "Engineering"
       ]
