@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-05T20:08:34.950Z",
+  "generatedAt": "2026-12-06T06:46:43.469Z",
   "items": [
+    {
+      "id": "microsoft-makes-foundry-local-and-github-enterprise-local-genera",
+      "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-06T05:30:00.000Z",
+      "summaryShort": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local. At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises",
+      "tags": [
+        "Databases",
+        "Cloud"
+      ]
+    },
     {
       "id": "google-open-sources-abfs-to-accelerate-development-in-large-git-",
       "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
@@ -46,14 +58,14 @@
       ]
     },
     {
-      "id": "circleci-expands-smarter-testing-to-reduce-ci-cd-costs-and-accel",
-      "title": "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-04T12:00:00.000Z",
-      "summaryShort": "CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development. CircleCI is expanding its Smarter Testing capabilities to help engineering teams reduce CI/CD pipeline times and compute costs as AI coding agents ",
+      "id": "openai-and-anthropic-say-newfound-cryptography-vulnerabilities-a",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "summaryShort": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’. OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
       "tags": [
-        "AI"
+        "Engineering"
       ]
     },
     {
@@ -74,17 +86,6 @@
       "sourceUrl": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
       "publishedAt": "2026-12-05T17:00:00.000Z",
       "summaryShort": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package. The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projec",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "jensen-huang-does-not-recall",
-      "title": "Jensen Huang does not recall",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "publishedAt": "2026-12-05T16:45:11.000Z",
-      "summaryShort": "Jensen Huang does not recall. Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
       "tags": [
         "Engineering"
       ]
