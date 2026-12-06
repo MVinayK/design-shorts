@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-06T06:46:43.469Z",
+  "generatedAt": "2026-12-06T20:08:54.680Z",
   "items": [
+    {
+      "id": "datadog-open-sources-pg-proxy-to-unify-postgresql-pooling-and-ro",
+      "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-06T18:10:00.000Z",
+      "summaryShort": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing. Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go.",
+      "tags": [
+        "Engineering"
+      ]
+    },
     {
       "id": "microsoft-makes-foundry-local-and-github-enterprise-local-genera",
       "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
@@ -47,45 +58,34 @@
       ]
     },
     {
-      "id": "uber-autoclean-removes-1-million-lines-of-stale-code-and-16-000-",
-      "title": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-04T14:33:00.000Z",
-      "summaryShort": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags. Uber's AutoClean system has removed more than 16,000 stale feature flags and over 1 million lines of code across its monorepositories.",
+      "id": "techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundai-s-role-i",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "publishedAt": "2026-12-06T17:05:00.000Z",
+      "summaryShort": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis. Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "openai-and-anthropic-say-newfound-cryptography-vulnerabilities-a",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "id": "pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infall",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "publishedAt": "2026-12-05T20:22:40.000Z",
-      "summaryShort": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’. OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "youtube-says-it-s-cutting-off-fully-ai-tracks-from-subscription-",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "publishedAt": "2026-12-05T18:51:03.000Z",
-      "summaryShort": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts. YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "summaryShort": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’. Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-",
-      "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
+      "id": "done-obsessing-over-spotify-wrapped-meet-the-copycats",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-      "publishedAt": "2026-12-05T17:00:00.000Z",
-      "summaryShort": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package. The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projec",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "publishedAt": "2026-12-06T16:00:00.000Z",
+      "summaryShort": "Done obsessing over Spotify Wrapped? Meet the copycats.",
       "tags": [
         "Engineering"
       ]
