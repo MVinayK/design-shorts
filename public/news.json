@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-06T20:08:54.680Z",
+  "generatedAt": "2026-12-07T07:17:18.241Z",
   "items": [
+    {
+      "id": "google-releases-a2ui-1-0-with-bidirectional-function-calls-for-a",
+      "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-07T06:39:00.000Z",
+      "summaryShort": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces. Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "aws-re-invent-2026-ai-agents-infrastructure-and-databases-among-",
+      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-06T20:07:00.000Z",
+      "summaryShort": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights. The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4.",
+      "tags": [
+        "AI",
+        "Databases",
+        "Cloud"
+      ]
+    },
     {
       "id": "datadog-open-sources-pg-proxy-to-unify-postgresql-pooling-and-ro",
       "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
@@ -18,7 +42,7 @@
       "sourceName": "InfoQ",
       "sourceUrl": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "publishedAt": "2026-12-06T05:30:00.000Z",
-      "summaryShort": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local. At Ignite 2026 Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises",
+      "summaryShort": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local. At Ignite 2026, Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premise",
       "tags": [
         "Databases",
         "Cloud"
@@ -36,56 +60,34 @@
       ]
     },
     {
-      "id": "cloudflare-adopts-quepaxa-a-leaderless-consensus-algorithm",
-      "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-05T05:42:00.000Z",
-      "summaryShort": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm. Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader.",
+      "id": "vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-yea",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "summaryShort": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation. Anything is recommending that its app-building customers migrate to rival Replit.",
       "tags": [
-        "Cloud"
+        "AI"
       ]
     },
     {
-      "id": "firefox-159-enables-css-scroll-driven-animations-completing-base",
-      "title": "Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-04T15:41:00.000Z",
-      "summaryShort": "Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers. Firefox 159, released 27 October 2026, enables CSS scroll-driven animations by default.",
+      "id": "snl-lampoons-the-bipartisan-whoopass-of-jensen-huang-s-senate-he",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "publishedAt": "2026-12-06T21:03:40.000Z",
+      "summaryShort": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing. This was probably inevitable.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundai-s-role-i",
-      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis",
+      "id": "attorney-general-todd-blanche-doesn-t-think-nvidia-committed-any",
+      "title": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-      "publishedAt": "2026-12-06T17:05:00.000Z",
-      "summaryShort": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis. Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infall",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "publishedAt": "2026-12-06T16:32:36.000Z",
-      "summaryShort": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’. Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "done-obsessing-over-spotify-wrapped-meet-the-copycats",
-      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-      "publishedAt": "2026-12-06T16:00:00.000Z",
-      "summaryShort": "Done obsessing over Spotify Wrapped? Meet the copycats.",
+      "sourceUrl": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "publishedAt": "2026-12-06T20:29:22.000Z",
+      "summaryShort": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes. The U.S.",
       "tags": [
         "Engineering"
       ]
