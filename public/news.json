@@ -1,95 +1,92 @@
 {
-  "generatedAt": "2026-12-07T07:17:18.241Z",
+  "generatedAt": "2026-12-08T01:38:47.222Z",
   "items": [
     {
-      "id": "google-releases-a2ui-1-0-with-bidirectional-function-calls-for-a",
-      "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+      "id": "chrome-154-introduces-frame-sizing-css-property-replacing-postme",
+      "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-07T06:39:00.000Z",
-      "summaryShort": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces. Google released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces instead of text.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-07T16:23:00.000Z",
+      "summaryShort": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes. Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in me",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "jep-546-lets-zgc-size-its-own-heap-in-jdk-28-behind-an-opt-in-fl",
+      "title": "JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/jep-546-jdk-28/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-07T15:35:00.000Z",
+      "summaryShort": "JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag. JEP 546 adds opt-in adaptive heap sizing to ZGC in JDK 28.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "java-news-roundup-jdk-28-in-rampdown-jdk-29-expert-group-micropr",
+      "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-07T15:30:00.000Z",
+      "summaryShort": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster. This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Grou",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "openai-builds-llm-based-ad-stack-for-chatgpt-reaching-1b-revenue",
+      "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-07T14:31:00.000Z",
+      "summaryShort": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate. OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "podcast-object-capabilities-for-ai-agents-preventing-credential-",
+      "title": "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-07T11:00:00.000Z",
+      "summaryShort": "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes. In this podcast episode, Ariadne Conill and Kavitha Daula from Edera detail how object capability-based bounded authority (OCAP) simplifies isolati",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "aws-re-invent-2026-ai-agents-infrastructure-and-databases-among-",
-      "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-06T20:07:00.000Z",
-      "summaryShort": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights. The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4.",
-      "tags": [
-        "AI",
-        "Databases",
-        "Cloud"
-      ]
-    },
-    {
-      "id": "datadog-open-sources-pg-proxy-to-unify-postgresql-pooling-and-ro",
-      "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-06T18:10:00.000Z",
-      "summaryShort": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing. Datadog has open-sourced PG Proxy, a PostgreSQL proxy and transaction-level connection pooler in Go.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "microsoft-makes-foundry-local-and-github-enterprise-local-genera",
-      "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-06T05:30:00.000Z",
-      "summaryShort": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local. At Ignite 2026, Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premise",
-      "tags": [
-        "Databases",
-        "Cloud"
-      ]
-    },
-    {
-      "id": "google-open-sources-abfs-to-accelerate-development-in-large-git-",
-      "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "summaryShort": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories. Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build time",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-yea",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "id": "instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "publishedAt": "2026-12-06T21:42:49.000Z",
-      "summaryShort": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation. Anything is recommending that its app-building customers migrate to rival Replit.",
+      "sourceUrl": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "publishedAt": "2026-12-07T23:21:34.000Z",
+      "summaryShort": "Instinct and DoorDash team up for agent-led deliveries. Want AI to order a burrito for you?",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "snl-lampoons-the-bipartisan-whoopass-of-jensen-huang-s-senate-he",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "id": "allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-",
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "publishedAt": "2026-12-06T21:03:40.000Z",
-      "summaryShort": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing. This was probably inevitable.",
+      "sourceUrl": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "publishedAt": "2026-12-07T21:52:18.000Z",
+      "summaryShort": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’. In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "attorney-general-todd-blanche-doesn-t-think-nvidia-committed-any",
-      "title": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
+      "id": "nvidia-s-secret-deal-with-beijing-regulators-helped-chinese-ai-l",
+      "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "publishedAt": "2026-12-06T20:29:22.000Z",
-      "summaryShort": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes. The U.S.",
+      "sourceUrl": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "publishedAt": "2026-12-07T21:23:35.000Z",
+      "summaryShort": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up. DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
       "tags": [
-        "Engineering"
+        "AI"
       ]
     }
   ]
