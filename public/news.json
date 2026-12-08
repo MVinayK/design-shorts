@@ -1,92 +1,93 @@
 {
-  "generatedAt": "2026-12-08T01:38:47.222Z",
+  "generatedAt": "2026-12-08T23:21:18.762Z",
   "items": [
     {
-      "id": "chrome-154-introduces-frame-sizing-css-property-replacing-postme",
-      "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
+      "id": "gemini-decisions-api-answers-questions-on-multimodal-inputs-in-m",
+      "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-07T16:23:00.000Z",
-      "summaryShort": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes. Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in me",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "jep-546-lets-zgc-size-its-own-heap-in-jdk-28-behind-an-opt-in-fl",
-      "title": "JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/jep-546-jdk-28/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-07T15:35:00.000Z",
-      "summaryShort": "JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag. JEP 546 adds opt-in adaptive heap sizing to ZGC in JDK 28.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-08T20:49:00.000Z",
+      "summaryShort": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text. Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "java-news-roundup-jdk-28-in-rampdown-jdk-29-expert-group-micropr",
-      "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+      "id": "google-extends-ai-studio-to-support-full-stack-firebase-powered-",
+      "title": "Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-07T15:30:00.000Z",
-      "summaryShort": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster. This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Grou",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-08T19:00:00.000Z",
+      "summaryShort": "Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps. Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data",
       "tags": [
-        "Engineering"
+        "AI",
+        "Cloud"
       ]
     },
     {
-      "id": "openai-builds-llm-based-ad-stack-for-chatgpt-reaching-1b-revenue",
-      "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+      "id": "google-deepmind-open-sources-cellgemma-for-predicting-cell-respo",
+      "title": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-07T14:31:00.000Z",
-      "summaryShort": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate. OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "podcast-object-capabilities-for-ai-agents-preventing-credential-",
-      "title": "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-07T11:00:00.000Z",
-      "summaryShort": "Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes. In this podcast episode, Ariadne Conill and Kavitha Daula from Edera detail how object capability-based bounded authority (OCAP) simplifies isolati",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-08T18:47:00.000Z",
+      "summaryShort": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses. Google DeepMind has open-sourced CellGemma, a biological foundation model that predicts how a cell's gene expression changes after a drug, gene edit, immune signal, or cl",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "instinct-and-doordash-team-up-for-agent-led-deliveries",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "publishedAt": "2026-12-07T23:21:34.000Z",
-      "summaryShort": "Instinct and DoorDash team up for agent-led deliveries. Want AI to order a burrito for you?",
+      "id": "amazon-releases-ergo-a-1-1t-parameter-open-weight-agentic-model",
+      "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "summaryShort": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model. Amazon recently unveiled their open-weight agentic reasoning model Ergo.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-",
-      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "id": "openai-builds-ai-powered-performance-factory-to-keep-chatgpt-run",
+      "title": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/openai-performance-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "summaryShort": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast. OpenAI has developed an autonomous performance engineering system that uses Codex agents to investigate and help resolve performance regressions across ChatGPT.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "microsoft-ai-agents-evade-humans-invented-their-own-language-cal",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "publishedAt": "2026-12-07T21:52:18.000Z",
-      "summaryShort": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’. In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "publishedAt": "2026-12-08T23:06:51.000Z",
+      "summaryShort": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers. Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways huma",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-mont",
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "publishedAt": "2026-12-08T22:54:27.000Z",
+      "summaryShort": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round. Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "vevo-is-shutting-down-in-2027",
+      "title": "Vevo is shutting down in 2027",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
+      "publishedAt": "2026-12-08T21:26:35.000Z",
+      "summaryShort": "Vevo is shutting down in 2027. Artists’ music videos will continue to be accessible through their official YouTube channels.",
       "tags": [
         "Engineering"
-      ]
-    },
-    {
-      "id": "nvidia-s-secret-deal-with-beijing-regulators-helped-chinese-ai-l",
-      "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "publishedAt": "2026-12-07T21:23:35.000Z",
-      "summaryShort": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up. DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "tags": [
-        "AI"
       ]
     }
   ]
