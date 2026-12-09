@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-08T23:21:18.762Z",
+  "generatedAt": "2026-12-09T10:36:36.337Z",
   "items": [
+    {
+      "id": "article-turning-your-android-app-into-a-tool-for-ai-agents-with-",
+      "title": "Article: Turning Your Android App Into a Tool for AI Agents with AppFunctions",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/articles/android-appfunctions-agent-interface/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "summaryShort": "Article: Turning Your Android App Into a Tool for AI Agents with AppFunctions. This article walks you through adopting Android AppFunctions to make your mobile app accessible to AI agents.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "laravel-for-rust-in-public-beta-with-async-runtime-and-compile-t",
+      "title": "Laravel for Rust in Public Beta with Async Runtime and Compile-Time Safety",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/laravel-rust-beta/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-09T06:44:00.000Z",
+      "summaryShort": "Laravel for Rust in Public Beta with Async Runtime and Compile-Time Safety. Laravel released Laravel for Rust in public beta.",
+      "tags": [
+        "Engineering"
+      ]
+    },
     {
       "id": "gemini-decisions-api-answers-questions-on-multimodal-inputs-in-m",
       "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
@@ -36,58 +58,36 @@
       ]
     },
     {
-      "id": "amazon-releases-ergo-a-1-1t-parameter-open-weight-agentic-model",
-      "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "summaryShort": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model. Amazon recently unveiled their open-weight agentic reasoning model Ergo.",
+      "id": "fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to",
+      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "summaryShort": "Fusion startup Realta clears a key heat threshold on the road to a power plant. Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
       "tags": [
-        "AI"
+        "Engineering"
       ]
     },
     {
-      "id": "openai-builds-ai-powered-performance-factory-to-keep-chatgpt-run",
-      "title": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/openai-performance-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-08T12:00:00.000Z",
-      "summaryShort": "OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast. OpenAI has developed an autonomous performance engineering system that uses Codex agents to investigate and help resolve performance regressions across ChatGPT.",
+      "id": "elon-musk-s-tesla-spacex-mega-merger-was-never-going-to-add-up",
+      "title": "Elon Musk's Tesla-SpaceX mega-merger was never going to add up",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+      "publishedAt": "2026-12-08T23:54:44.000Z",
+      "summaryShort": "Elon Musk's Tesla-SpaceX mega-merger was never going to add up. A whole list of reasons killed the merger.",
       "tags": [
-        "AI"
+        "Engineering"
       ]
     },
     {
-      "id": "microsoft-ai-agents-evade-humans-invented-their-own-language-cal",
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "id": "microsoft-calls-for-ai-laws-warning-that-agents-are-slipping-out",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
       "sourceName": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
       "publishedAt": "2026-12-08T23:06:51.000Z",
-      "summaryShort": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers. Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways huma",
+      "summaryShort": "Microsoft calls for AI laws, warning that agents are slipping out of human control. Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't underst",
       "tags": [
         "AI"
-      ]
-    },
-    {
-      "id": "robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-mont",
-      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      "publishedAt": "2026-12-08T22:54:27.000Z",
-      "summaryShort": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round. Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "vevo-is-shutting-down-in-2027",
-      "title": "Vevo is shutting down in 2027",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/",
-      "publishedAt": "2026-12-08T21:26:35.000Z",
-      "summaryShort": "Vevo is shutting down in 2027. Artists’ music videos will continue to be accessible through their official YouTube channels.",
-      "tags": [
-        "Engineering"
       ]
     }
   ]
