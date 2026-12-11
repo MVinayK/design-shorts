@@ -1,92 +1,93 @@
 {
-  "generatedAt": "2026-12-10T02:41:41.005Z",
+  "generatedAt": "2026-12-11T05:35:33.638Z",
   "items": [
     {
-      "id": "hugging-face-introduces-container-repos-to-host-oci-images-along",
-      "title": "Hugging Face Introduces Container Repos to Host OCI Images Alongside Models",
+      "id": "linkedin-runs-self-managed-kubernetes-across-500-000-bare-metal-",
+      "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-09T17:55:00.000Z",
-      "summaryShort": "Hugging Face Introduces Container Repos to Host OCI Images Alongside Models. Hugging Face has added Container Repos, an OCI registry at cr.hf.co that sits next to models on the Hub and uses Xet to deduplicate image layers at the chunk level",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "paypal-mcp-gateway-handles-3-6m-tool-calls-across-nearly-200-ser",
-      "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-09T14:08:00.000Z",
-      "summaryShort": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers. PayPal has built an enterprise Model Context Protocol (MCP) gateway connecting nearly 200 servers and 3,318 tools.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "how-uber-tests-whether-agent-skills-improve-results",
-      "title": "How Uber Tests Whether Agent Skills Improve Results",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-09T11:40:00.000Z",
-      "summaryShort": "How Uber Tests Whether Agent Skills Improve Results. Uber Engineering have recently described how it tests whether an agent skill improves results by running the same prompts with and without it in an isolated environment, with a judge pick",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "presentation-evolving-wise-architecture-to-power-a-global-accoun",
-      "title": "Presentation: Evolving Wise Architecture to Power a Global Account",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-09T11:00:00.000Z",
-      "summaryShort": "Presentation: Evolving Wise Architecture to Power a Global Account. Andrei Tognolo explains how Wise transformed its monolithic architecture to power a global account with 900+ microservices.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-10T20:10:00.000Z",
+      "summaryShort": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers. LinkedIn has described its self-managed Kubernetes platform across more than 500,000 bare-metal servers.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "article-turning-your-android-app-into-a-tool-for-ai-agents-with-",
-      "title": "Article: Turning Your Android App Into a Tool for AI Agents with AppFunctions",
+      "id": "anthropic-urges-developers-to-strip-outdated-structure-from-agen",
+      "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/articles/android-appfunctions-agent-interface/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-09T09:00:00.000Z",
-      "summaryShort": "Article: Turning Your Android App Into a Tool for AI Agents with AppFunctions. This article walks you through adopting Android AppFunctions to make your mobile app accessible to AI agents.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-10T17:59:00.000Z",
+      "summaryShort": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses. Anthropic has released \"Unhobbling Agent Harnesses,\".",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "publishedAt": "2026-12-10T02:00:00.000Z",
-      "summaryShort": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei. Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "id": "preact-11-reaches-stable-with-finalised-migration-path-and-expan",
+      "title": "Preact 11 Reaches Stable with Finalised Migration Path and Expanded preact/compat Surface",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/preact-11-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-10T13:25:00.000Z",
+      "summaryShort": "Preact 11 Reaches Stable with Finalised Migration Path and Expanded preact/compat Surface. Preact 11 reached stable release on 29 September 2026, with Hydration 2.0, default ref forwarding, and ESM-only bundling.",
       "tags": [
-        "AI"
+        "Engineering"
       ]
     },
     {
-      "id": "nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-it",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "id": "how-software-developers-can-invest-in-fundamentals-to-grow-and-r",
+      "title": "How Software Developers Can Invest in Fundamentals to Grow and Remain Effective",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/software-developers-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-10T11:36:00.000Z",
+      "summaryShort": "How Software Developers Can Invest in Fundamentals to Grow and Remain Effective. Waves in programming haven't eliminated the need to understand problems; typing code was never the hardest part, Yinka Omole mentioned in his talk The Hidden P",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "cloudflare-lets-websites-expose-a-search-endpoint-for-ai-agents",
+      "title": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-10T08:29:00.000Z",
+      "summaryShort": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents. Cloudflare has introduced Search for Agents, a toggle that indexes a website with AI Search and serves a /.well-known/search endpoint on the site's own domain, so AI agents ca",
+      "tags": [
+        "AI",
+        "Cloud"
+      ]
+    },
+    {
+      "id": "nvidia-s-stock-gives-back-its-huang-bump-entirely",
+      "title": "Nvidia's stock gives back its Huang bump entirely",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "publishedAt": "2026-12-10T00:38:14.000Z",
-      "summaryShort": "Nvidia just issued a slew of new warnings about problems with its business. Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "publishedAt": "2026-12-11T00:55:42.000Z",
+      "summaryShort": "Nvidia's stock gives back its Huang bump entirely. Jensen Huang received a hero's welcome on Nov.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "it-shouldn-t-be-this-easy-to-launch-an-online-smear-campaign",
+      "title": "It shouldn't be this easy to launch an online smear campaign",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "publishedAt": "2026-12-10T23:08:36.000Z",
+      "summaryShort": "It shouldn't be this easy to launch an online smear campaign. The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences.",
       "tags": [
         "Cloud"
       ]
     },
     {
-      "id": "former-product-chief-at-x-launches-trust-infrastructure-startup-",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "id": "strictlyvc-s-going-to-the-googleplex-join-astro-teller-and-gideo",
+      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "publishedAt": "2026-12-09T22:26:39.000Z",
-      "summaryShort": "Former product chief at X launches trust infrastructure startup called Foil. A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "sourceUrl": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+      "publishedAt": "2026-12-10T22:56:36.000Z",
+      "summaryShort": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4. On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
       "tags": [
-        "Cloud"
+        "Engineering"
       ]
     }
   ]
