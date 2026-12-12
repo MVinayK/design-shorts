@@ -1,93 +1,92 @@
 {
-  "generatedAt": "2026-12-11T05:35:33.638Z",
+  "generatedAt": "2026-12-12T05:33:10.956Z",
   "items": [
     {
-      "id": "linkedin-runs-self-managed-kubernetes-across-500-000-bare-metal-",
-      "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
+      "id": "c-26-draft-reopened-over-contracts-objections-now-finalized-agai",
+      "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-10T20:10:00.000Z",
-      "summaryShort": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers. LinkedIn has described its self-managed Kubernetes platform across more than 500,000 bare-metal servers.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-11T22:00:00.000Z",
+      "summaryShort": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again. For the first time in C++ history, the C++ 26 draft, finalized last March, lost the national-body ballot and was sent back to theISO committee for further review.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "anthropic-urges-developers-to-strip-outdated-structure-from-agen",
-      "title": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses",
+      "id": "canva-adds-adaptive-backpressure-to-queue-workers-to-limit-depen",
+      "title": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-10T17:59:00.000Z",
-      "summaryShort": "Anthropic Urges Developers to Strip Outdated Structure from Agent Harnesses. Anthropic has released \"Unhobbling Agent Harnesses,\".",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-11T16:19:00.000Z",
+      "summaryShort": "Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload. Canva introduced Worker Backpressure, which adjusts queue worker concurrency based on processing failures.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "quarkus-releases-version-4-0-with-vert-x-5-hibernate-orm-8-quark",
+      "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-11T16:09:00.000Z",
+      "summaryShort": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More. The Quarkus team has released Quarkus 4.0, the first major version since 2023.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "gitlab-19-6-expands-agentic-development-with-greater-ai-governan",
+      "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-11T12:00:00.000Z",
+      "summaryShort": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security. GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer pr",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "preact-11-reaches-stable-with-finalised-migration-path-and-expan",
-      "title": "Preact 11 Reaches Stable with Finalised Migration Path and Expanded preact/compat Surface",
+      "id": "presentation-not-just-i-o-using-async-await-for-computational-sc",
+      "title": "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/preact-11-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-10T13:25:00.000Z",
-      "summaryShort": "Preact 11 Reaches Stable with Finalised Migration Path and Expanded preact/compat Surface. Preact 11 reached stable release on 29 September 2026, with Hydration 2.0, default ref forwarding, and ESM-only bundling.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "how-software-developers-can-invest-in-fundamentals-to-grow-and-r",
-      "title": "How Software Developers Can Invest in Fundamentals to Grow and Remain Effective",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/software-developers-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-10T11:36:00.000Z",
-      "summaryShort": "How Software Developers Can Invest in Fundamentals to Grow and Remain Effective. Waves in programming haven't eliminated the need to understand problems; typing code was never the hardest part, Yinka Omole mentioned in his talk The Hidden P",
+      "sourceUrl": "https://www.infoq.com/presentations/async-rust-polars/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "summaryShort": "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling. Orson Peters shares how Polars challenges standard systems dogma by applying async/await to compute-heavy workloads.",
       "tags": [
         "Architecture"
       ]
     },
     {
-      "id": "cloudflare-lets-websites-expose-a-search-endpoint-for-ai-agents",
-      "title": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-10T08:29:00.000Z",
-      "summaryShort": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents. Cloudflare has introduced Search for Agents, a toggle that indexes a website with AI Search and serves a /.well-known/search endpoint on the site's own domain, so AI agents ca",
+      "id": "zoox-co-founder-s-newest-project-is-a-shape-shifting-delivery-ro",
+      "title": "Zoox co-founder's newest project is a shape-shifting delivery robot",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "publishedAt": "2026-12-12T00:11:21.000Z",
+      "summaryShort": "Zoox co-founder's newest project is a shape-shifting delivery robot. Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
       "tags": [
-        "AI",
-        "Cloud"
+        "AI"
       ]
     },
     {
-      "id": "nvidia-s-stock-gives-back-its-huang-bump-entirely",
-      "title": "Nvidia's stock gives back its Huang bump entirely",
+      "id": "spacex-is-building-a-64-foot-wall-around-its-data-center-will-it",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "publishedAt": "2026-12-11T00:55:42.000Z",
-      "summaryShort": "Nvidia's stock gives back its Huang bump entirely. Jensen Huang received a hero's welcome on Nov.",
+      "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "publishedAt": "2026-12-11T20:57:05.000Z",
+      "summaryShort": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "it-shouldn-t-be-this-easy-to-launch-an-online-smear-campaign",
-      "title": "It shouldn't be this easy to launch an online smear campaign",
+      "id": "anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-      "publishedAt": "2026-12-10T23:08:36.000Z",
-      "summaryShort": "It shouldn't be this easy to launch an online smear campaign. The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences.",
+      "sourceUrl": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "publishedAt": "2026-12-11T18:35:40.000Z",
+      "summaryShort": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom. Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
       "tags": [
-        "Cloud"
-      ]
-    },
-    {
-      "id": "strictlyvc-s-going-to-the-googleplex-join-astro-teller-and-gideo",
-      "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
-      "publishedAt": "2026-12-10T22:56:36.000Z",
-      "summaryShort": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4. On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
-      "tags": [
-        "Engineering"
+        "AI"
       ]
     }
   ]
