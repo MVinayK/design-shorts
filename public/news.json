@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-12T05:33:10.956Z",
+  "generatedAt": "2026-12-13T04:07:44.511Z",
   "items": [
+    {
+      "id": "cloudsmith-launches-ai-skills-registry-for-agent-skills-governan",
+      "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-12T09:30:00.000Z",
+      "summaryShort": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance. At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types.",
+      "tags": [
+        "AI",
+        "Cloud",
+        "Architecture"
+      ]
+    },
+    {
+      "id": "aws-launches-elastic-load-balancing-for-envoy-with-managed-patch",
+      "title": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-12T07:54:00.000Z",
+      "summaryShort": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation. AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instanc",
+      "tags": [
+        "Engineering"
+      ]
+    },
     {
       "id": "c-26-draft-reopened-over-contracts-objections-now-finalized-agai",
       "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
@@ -35,58 +59,36 @@
       ]
     },
     {
-      "id": "gitlab-19-6-expands-agentic-development-with-greater-ai-governan",
-      "title": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "summaryShort": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security. GitLab has released version 19.6, introducing new capabilities across AI-assisted development, agent governance, security automation and developer pr",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "presentation-not-just-i-o-using-async-await-for-computational-sc",
-      "title": "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/presentations/async-rust-polars/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-11T11:00:00.000Z",
-      "summaryShort": "Presentation: Not Just I/O: Using Async/Await for Computational Scheduling. Orson Peters shares how Polars challenges standard systems dogma by applying async/await to compute-heavy workloads.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "zoox-co-founder-s-newest-project-is-a-shape-shifting-delivery-ro",
-      "title": "Zoox co-founder's newest project is a shape-shifting delivery robot",
+      "id": "brooklyn-s-pioneer-works-says-it-s-deeply-sorry-for-hosting-pala",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "publishedAt": "2026-12-12T00:11:21.000Z",
-      "summaryShort": "Zoox co-founder's newest project is a shape-shifting delivery robot. Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "spacex-is-building-a-64-foot-wall-around-its-data-center-will-it",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "publishedAt": "2026-12-11T20:57:05.000Z",
-      "summaryShort": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?.",
+      "sourceUrl": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "publishedAt": "2026-12-12T22:10:44.000Z",
+      "summaryShort": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party. Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-",
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "id": "google-may-have-paused-its-work-with-data-labeling-startup-merco",
+      "title": "Google may have paused its work with data labeling startup Mercor",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "publishedAt": "2026-12-11T18:35:40.000Z",
-      "summaryShort": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom. Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "sourceUrl": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "summaryShort": "Google may have paused its work with data labeling startup Mercor. The news is ostensibly unrelated to accusations about Mercor's business in China.",
       "tags": [
-        "AI"
+        "Engineering"
+      ]
+    },
+    {
+      "id": "done-obsessing-over-spotify-wrapped-meet-the-copycats",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "publishedAt": "2026-12-12T20:00:00.000Z",
+      "summaryShort": "Done obsessing over Spotify Wrapped? Meet the copycats.",
+      "tags": [
+        "Engineering"
       ]
     }
   ]
