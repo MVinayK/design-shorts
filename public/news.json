@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-15T09:50:23.216Z",
+  "generatedAt": "2026-12-16T05:45:00.351Z",
   "items": [
+    {
+      "id": "aws-previews-aurora-postgresql-integration-with-s3-tables",
+      "title": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "summaryShort": "AWS Previews Aurora PostgreSQL Integration with S3 Tables. AWS has introduced a fully managed integration between Amazon Aurora PostgreSQL and Amazon S3 Tables currently in preview.",
+      "tags": [
+        "Cloud"
+      ]
+    },
     {
       "id": "article-building-a-mobile-testing-automation-framework-with-maes",
       "title": "Article: Building a Mobile Testing Automation Framework with Maestro and MCP",
@@ -46,48 +57,36 @@
       ]
     },
     {
-      "id": "java-news-roundup-yupiik-bundlebee-adk-for-kotlin-spring-tools-a",
-      "title": "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-14T16:00:00.000Z",
-      "summaryShort": "Java News Roundup: Yupiik BundleBee, ADK for Kotlin, Spring Tools, Azul Payara, JBang, Hibernate. This week's Java roundup for December 7th, 2026, features news highlighting: new TornadoVM AI Connector and Spring AI Agent utilities; GA rele",
+      "id": "meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "publishedAt": "2026-12-16T03:42:00.000Z",
+      "summaryShort": "Meta brings Muse to India after forcing Instinct off WhatsApp. Muse app will be available only on iOS in India at launch",
       "tags": [
-        "AI"
+        "Engineering"
       ]
     },
     {
-      "id": "oracle-said-it-immediately-sold-microsoft-s-abandoned-gpus",
-      "title": "Oracle said it immediately sold Microsoft's abandoned GPUs",
+      "id": "three-former-sequoia-investors-raise-335m-to-make-20-bets-on-ind",
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-      "publishedAt": "2026-12-15T01:06:42.000Z",
-      "summaryShort": "Oracle said it immediately sold Microsoft's abandoned GPUs. Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud.",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "publishedAt": "2026-12-16T00:30:00.000Z",
+      "summaryShort": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders. The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
       "tags": [
-        "Databases",
-        "Cloud"
+        "Engineering"
       ]
     },
     {
-      "id": "oracle-thumbs-its-nose-at-ai-bears-says-it-s-8216-fully-funded-t",
-      "title": "Oracle thumbs its nose at AI bears, says it's &#8216;fully funded' through 2030 for its AI build-out",
+      "id": "cash-cow-halter-s-smart-collars-now-have-it-valued-at-5-3b",
+      "title": "Cash cow? Halter's smart collars now have it valued at $5.3B",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "publishedAt": "2026-12-15T00:46:47.000Z",
-      "summaryShort": "Oracle thumbs its nose at AI bears, says it's &#8216;fully funded' through 2030 for its AI build-out. Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "sourceUrl": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+      "publishedAt": "2026-12-16T00:28:40.000Z",
+      "summaryShort": "Cash cow? Halter's smart collars now have it valued at $5.3B.",
       "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-pu",
-      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-      "publishedAt": "2026-12-14T23:13:28.000Z",
-      "summaryShort": "Kodiak AI makes the leap to commercial driverless trucking on public highways. A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
-      "tags": [
-        "AI"
+        "Engineering"
       ]
     }
   ]
