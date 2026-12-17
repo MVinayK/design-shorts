@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:54:49.372Z",
+  "generatedAt": "2026-12-17T05:17:47.044Z",
   "items": [
     {
       "id": "pixel-a-react-toolkit-for-pixel-perfect-graphical-apps-that-run-",
@@ -58,36 +58,36 @@
       ]
     },
     {
-      "id": "state-ags-say-they-don-t-need-new-laws-to-rein-in-frontier-ai",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "id": "how-higgsfield-built-a-fast-growing-business-around-ai-video",
+      "title": "How Higgsfield built a fast-growing business around AI video",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "publishedAt": "2026-12-16T20:48:54.000Z",
-      "summaryShort": "State AGs say they don’t need new laws to rein in frontier AI. Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "publishedAt": "2026-12-17T04:53:24.000Z",
+      "summaryShort": "How Higgsfield built a fast-growing business around AI video. Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "uc-berkeley-professor-launches-platform-to-help-academics-protec",
-      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "id": "apple-s-vision-pro-8220-feels-like-a-dead-product-8221-to-its-ow",
+      "title": "Apple's Vision Pro &#8220;feels like a dead product&#8221; to its own retail staff",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
-      "publishedAt": "2026-12-16T20:40:08.000Z",
-      "summaryShort": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age. Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "the-unfolding-jensen-huang-scandal-a-timeline",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "publishedAt": "2026-12-16T20:40:00.000Z",
-      "summaryShort": "The unfolding Jensen Huang scandal: a timeline. Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "publishedAt": "2026-12-17T01:25:21.000Z",
+      "summaryShort": "Apple's Vision Pro &#8220;feels like a dead product&#8221; to its own retail staff. Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
       "tags": [
         "Engineering"
+      ]
+    },
+    {
+      "id": "meta-s-muse-can-now-make-images-and-videos-so-brace-for-holiday-",
+      "title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "publishedAt": "2026-12-17T01:09:22.000Z",
+      "summaryShort": "Meta's Muse can now make images and videos, so brace for holiday AI slop. Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "tags": [
+        "AI"
       ]
     }
   ]
