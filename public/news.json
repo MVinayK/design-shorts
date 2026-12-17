@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-17T05:17:47.044Z",
+  "generatedAt": "2026-12-17T17:48:16.179Z",
   "items": [
+    {
+      "id": "tanstack-start-1-0-ships-as-stable-pitching-explicit-apis-and-5-",
+      "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-17T13:21:00.000Z",
+      "summaryShort": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains. TanStack Start, a full-stack framework for React and Solid, reached a stable 1.0 release on 13 October 2026.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "human-advantages-of-technology-teams-in-the-age-of-ai",
+      "title": "Human Advantages of Technology Teams in the Age of AI",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-17T11:53:00.000Z",
+      "summaryShort": "Human Advantages of Technology Teams in the Age of AI. Humans feel dynamics like trust, intention, and belonging; we think together and can collectively work better.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "cisco-and-openai-launch-shirudo-for-runtime-vulnerability-protec",
+      "title": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-17T09:00:00.000Z",
+      "summaryShort": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection. Cisco and OpenAI have launched Shirudo, an open source security platform that provides runtime protections for Linux systems.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "rust-anything-automates-incremental-rust-migrations-using-behavi",
+      "title": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-17T06:06:00.000Z",
+      "summaryShort": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay. Rust Anything is an open-source harness and MCP server that guides coding agents in porting code to Rust.",
+      "tags": [
+        "Engineering"
+      ]
+    },
     {
       "id": "pixel-a-react-toolkit-for-pixel-perfect-graphical-apps-that-run-",
       "title": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
@@ -13,81 +57,36 @@
       ]
     },
     {
-      "id": "github-introduces-agent-host-protocol-for-cross-device-ai-agent-",
-      "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-16T14:56:00.000Z",
-      "summaryShort": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions. GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments.",
-      "tags": [
-        "AI",
-        "Cloud"
-      ]
-    },
-    {
-      "id": "presentation-reliable-retrieval-for-production-ai-systems",
-      "title": "Presentation: Reliable Retrieval for Production AI Systems",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "summaryShort": "Presentation: Reliable Retrieval for Production AI Systems. Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "article-building-privacy-aware-mcp-servers-an-engineering-runboo",
-      "title": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-16T09:00:00.000Z",
-      "summaryShort": "Article: Building Privacy-Aware MCP Servers: An Engineering Runbook. This article examines privacy risks in MCP servers that return more personal data than a task requires.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "jaeger-previews-ai-assisted-troubleshooting-for-opentelemetry-tr",
-      "title": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-16T09:00:00.000Z",
-      "summaryShort": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces. Jaeger, the CNCF-graduated distributed tracing project, has previewed its first integrated AI-assisted troubleshooting and GenAI observability experience.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "how-higgsfield-built-a-fast-growing-business-around-ai-video",
-      "title": "How Higgsfield built a fast-growing business around AI video",
+      "id": "nvidia-s-board-told-to-testify-publicly-about-chip-smuggling-nex",
+      "title": "Nvidia's board told to testify publicly about chip smuggling next year",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "publishedAt": "2026-12-17T04:53:24.000Z",
-      "summaryShort": "How Higgsfield built a fast-growing business around AI video. Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "sourceUrl": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "publishedAt": "2026-12-17T17:42:57.000Z",
+      "summaryShort": "Nvidia's board told to testify publicly about chip smuggling next year. Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "apple-s-vision-pro-8220-feels-like-a-dead-product-8221-to-its-ow",
-      "title": "Apple's Vision Pro &#8220;feels like a dead product&#8221; to its own retail staff",
+      "id": "suno-s-new-spin-feature-lets-users-remix-ai-music-without-writin",
+      "title": "Suno's new Spin feature lets users remix AI music without writing prompts",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-      "publishedAt": "2026-12-17T01:25:21.000Z",
-      "summaryShort": "Apple's Vision Pro &#8220;feels like a dead product&#8221; to its own retail staff. Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "sourceUrl": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "publishedAt": "2026-12-17T17:30:00.000Z",
+      "summaryShort": "Suno's new Spin feature lets users remix AI music without writing prompts. With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-",
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summaryShort": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll. The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
       "tags": [
         "Engineering"
-      ]
-    },
-    {
-      "id": "meta-s-muse-can-now-make-images-and-videos-so-brace-for-holiday-",
-      "title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "publishedAt": "2026-12-17T01:09:22.000Z",
-      "summaryShort": "Meta's Muse can now make images and videos, so brace for holiday AI slop. Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "tags": [
-        "AI"
       ]
     }
   ]
