@@ -1,93 +1,93 @@
 {
-  "generatedAt": "2026-12-18T04:44:24.538Z",
+  "generatedAt": "2026-12-18T17:32:20.363Z",
   "items": [
     {
-      "id": "google-ml-kit-decisions-api-brings-fast-text-and-image-based-dec",
-      "title": "Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android",
+      "id": "qcon-ai-ny-2026-when-software-becomes-a-user-identity-and-author",
+      "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-17T19:00:00.000Z",
-      "summaryShort": "Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android. Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-18T16:18:00.000Z",
+      "summaryShort": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production. At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authenticat",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "linkedin-uses-database-pin-to-preserve-consistency-during-live-d",
+      "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-18T14:16:00.000Z",
+      "summaryShort": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations. LinkedIn introduced Database Pin, a per-entity routing mechanism for migrating financial systems from Oracle to MySQL without downtime.",
+      "tags": [
+        "Databases"
+      ]
+    },
+    {
+      "id": "gitlab-demonstrates-governed-agentic-engineering-across-the-soft",
+      "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "summaryShort": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle. GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, q",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "presentation-use-lifetimes-for-what",
+      "title": "Presentation: Use<’lifetimes> For<’what>",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "summaryShort": "Presentation: Use For . Ethan Brierley shares an origin-based model for mastering Rust lifetimes using Polonius and sets of loans.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "grafana-cloud-agent-observability-reaches-ga",
+      "title": "Grafana Cloud Agent Observability Reaches GA",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "summaryShort": "Grafana Cloud Agent Observability Reaches GA. Grafana Labs has made Agent Observability generally available in Grafana Cloud.",
       "tags": [
         "AI",
         "Cloud"
       ]
     },
     {
-      "id": "tanstack-start-1-0-ships-as-stable-pitching-explicit-apis-and-5-",
-      "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-17T13:21:00.000Z",
-      "summaryShort": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains. TanStack Start, a full-stack framework for React and Solid, reached a stable 1.0 release on 13 October 2026.",
+      "id": "advancedmd-takes-healthcare-software-used-by-65-000-providers-of",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern'",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "publishedAt": "2026-12-18T17:04:15.000Z",
+      "summaryShort": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern'. The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "human-advantages-of-technology-teams-in-the-age-of-ai",
-      "title": "Human Advantages of Technology Teams in the Age of AI",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-17T11:53:00.000Z",
-      "summaryShort": "Human Advantages of Technology Teams in the Age of AI. Humans feel dynamics like trust, intention, and belonging; we think together and can collectively work better.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "cisco-and-openai-launch-shirudo-for-runtime-vulnerability-protec",
-      "title": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-17T09:00:00.000Z",
-      "summaryShort": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection. Cisco and OpenAI have launched Shirudo, an open source security platform that provides runtime protections for Linux systems.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "rust-anything-automates-incremental-rust-migrations-using-behavi",
-      "title": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-17T06:06:00.000Z",
-      "summaryShort": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay. Rust Anything is an open-source harness and MCP server that guides coding agents in porting code to Rust.",
+      "id": "openai-adds-live-video-chat-to-chatgpt",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "summaryShort": "OpenAI adds live video chat to ChatGPT. This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
       "tags": [
         "Engineering"
       ]
     },
     {
       "id": "thinking-machines-launches-its-real-time-ai-model-in-limited-pre",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "sourceName": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "publishedAt": "2026-12-18T01:32:25.000Z",
-      "summaryShort": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it. After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "summaryShort": "Thinking Machines launches its real-time AI model in limited preview. After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "tags": [
         "AI"
-      ]
-    },
-    {
-      "id": "india-s-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "publishedAt": "2026-12-18T01:02:00.000Z",
-      "summaryShort": "India’s deep tech ambitions collide with its VCs’ risk appetite. Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "publishedAt": "2026-12-17T22:55:45.000Z",
-      "summaryShort": "Tesla Cybercab crash in Texas comes amid robotaxi expansion. The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-      "tags": [
-        "Engineering"
       ]
     }
   ]
