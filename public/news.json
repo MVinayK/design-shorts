@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-17T17:48:16.179Z",
+  "generatedAt": "2026-12-18T04:44:24.538Z",
   "items": [
+    {
+      "id": "google-ml-kit-decisions-api-brings-fast-text-and-image-based-dec",
+      "title": "Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-17T19:00:00.000Z",
+      "summaryShort": "Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android. Now in alpha, ML Kit Decisions API is designed for fast, structured, on-device decisions rather than open-ended text generation.",
+      "tags": [
+        "AI",
+        "Cloud"
+      ]
+    },
     {
       "id": "tanstack-start-1-0-ships-as-stable-pitching-explicit-apis-and-5-",
       "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
@@ -46,45 +58,34 @@
       ]
     },
     {
-      "id": "pixel-a-react-toolkit-for-pixel-perfect-graphical-apps-that-run-",
-      "title": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-16T15:38:00.000Z",
-      "summaryShort": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal. Zenbu-labs has released Pixel, an open-source toolkit for building graphical terminal applications with a TypeScript React API and a Rust rendering engine",
+      "id": "thinking-machines-launches-its-real-time-ai-model-in-limited-pre",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "publishedAt": "2026-12-18T01:32:25.000Z",
+      "summaryShort": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it. After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "india-s-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "publishedAt": "2026-12-18T01:02:00.000Z",
+      "summaryShort": "India’s deep tech ambitions collide with its VCs’ risk appetite. Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "nvidia-s-board-told-to-testify-publicly-about-chip-smuggling-nex",
-      "title": "Nvidia's board told to testify publicly about chip smuggling next year",
+      "id": "tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "publishedAt": "2026-12-17T17:42:57.000Z",
-      "summaryShort": "Nvidia's board told to testify publicly about chip smuggling next year. Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "suno-s-new-spin-feature-lets-users-remix-ai-music-without-writin",
-      "title": "Suno's new Spin feature lets users remix AI music without writing prompts",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-      "publishedAt": "2026-12-17T17:30:00.000Z",
-      "summaryShort": "Suno's new Spin feature lets users remix AI music without writing prompts. With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-",
-      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summaryShort": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll. The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+      "sourceUrl": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "publishedAt": "2026-12-17T22:55:45.000Z",
+      "summaryShort": "Tesla Cybercab crash in Texas comes amid robotaxi expansion. The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
       "tags": [
         "Engineering"
       ]
