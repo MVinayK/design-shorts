@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-19T04:36:56.472Z",
+  "generatedAt": "2026-12-19T16:47:17.414Z",
   "items": [
+    {
+      "id": "openai-at-qcon-ai-ny-2026-how-ai-reshapes-organizations",
+      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-19T14:17:00.000Z",
+      "summaryShort": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations. At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "cloudflare-introduces-spending-limits-for-workers-and-durable-ob",
+      "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-19T10:29:00.000Z",
+      "summaryShort": "Cloudflare Introduces Spending Limits for Workers and Durable Objects. Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined ",
+      "tags": [
+        "Cloud"
+      ]
+    },
     {
       "id": "qcon-ai-ny-2026-when-software-becomes-a-user-identity-and-author",
       "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
@@ -32,29 +54,6 @@
       "summaryShort": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle. GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, q",
       "tags": [
         "AI"
-      ]
-    },
-    {
-      "id": "presentation-use-lifetimes-for-what",
-      "title": "Presentation: Use<’lifetimes> For<’what>",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-18T11:00:00.000Z",
-      "summaryShort": "Presentation: Use For . Ethan Brierley shares an origin-based model for mastering Rust lifetimes using Polonius and sets of loans.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "grafana-cloud-agent-observability-reaches-ga",
-      "title": "Grafana Cloud Agent Observability Reaches GA",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-18T10:00:00.000Z",
-      "summaryShort": "Grafana Cloud Agent Observability Reaches GA. Grafana Labs has made Agent Observability generally available in Grafana Cloud.",
-      "tags": [
-        "AI",
-        "Cloud"
       ]
     },
     {
