@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:32:20.363Z",
+  "generatedAt": "2026-12-19T04:36:56.472Z",
   "items": [
     {
       "id": "qcon-ai-ny-2026-when-software-becomes-a-user-identity-and-author",
@@ -58,34 +58,34 @@
       ]
     },
     {
-      "id": "advancedmd-takes-healthcare-software-used-by-65-000-providers-of",
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern'",
+      "id": "cybersecurity-leaders-are-not-alright",
+      "title": "Cybersecurity leaders are not alright",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-      "publishedAt": "2026-12-18T17:04:15.000Z",
-      "summaryShort": "AdvancedMD takes healthcare software used by 65,000 providers offline over a &#8216;security concern'. The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "publishedAt": "2026-12-19T02:45:00.000Z",
+      "summaryShort": "Cybersecurity leaders are not alright. A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "what-colossal-didn-t-say-about-its-dire-wolves",
+      "title": "What Colossal didn't say about its dire wolves",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "publishedAt": "2026-12-19T01:10:18.000Z",
+      "summaryShort": "What Colossal didn't say about its dire wolves. The dire wolf story is coming apart.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "openai-adds-live-video-chat-to-chatgpt",
-      "title": "OpenAI adds live video chat to ChatGPT",
+      "id": "a16z-star-martin-casado-on-why-we-shouldn-t-fear-an-ai-security-",
+      "title": "a16z star Martin Casado on why we shouldn't fear an AI security apocalypse",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "summaryShort": "OpenAI adds live video chat to ChatGPT. This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "thinking-machines-launches-its-real-time-ai-model-in-limited-pre",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "publishedAt": "2026-12-18T01:32:25.000Z",
-      "summaryShort": "Thinking Machines launches its real-time AI model in limited preview. After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "publishedAt": "2026-12-18T23:43:27.000Z",
+      "summaryShort": "a16z star Martin Casado on why we shouldn't fear an AI security apocalypse. Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
       "tags": [
         "AI"
       ]
