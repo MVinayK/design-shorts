@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:47:17.414Z",
+  "generatedAt": "2026-12-20T04:24:58.754Z",
   "items": [
     {
       "id": "openai-at-qcon-ai-ny-2026-how-ai-reshapes-organizations",
@@ -57,34 +57,34 @@
       ]
     },
     {
-      "id": "cybersecurity-leaders-are-not-alright",
-      "title": "Cybersecurity leaders are not alright",
+      "id": "kathy-hochul-s-veto-looks-like-good-news-for-nyc-surveillance-pr",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "publishedAt": "2026-12-19T02:45:00.000Z",
-      "summaryShort": "Cybersecurity leaders are not alright. A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "what-colossal-didn-t-say-about-its-dire-wolves",
-      "title": "What Colossal didn't say about its dire wolves",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-      "publishedAt": "2026-12-19T01:10:18.000Z",
-      "summaryShort": "What Colossal didn't say about its dire wolves. The dire wolf story is coming apart.",
+      "sourceUrl": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "publishedAt": "2026-12-19T21:26:42.000Z",
+      "summaryShort": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban. NYC passed a separate ban on December 12.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "a16z-star-martin-casado-on-why-we-shouldn-t-fear-an-ai-security-",
-      "title": "a16z star Martin Casado on why we shouldn't fear an AI security apocalypse",
+      "id": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-control",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "publishedAt": "2026-12-18T23:43:27.000Z",
-      "summaryShort": "a16z star Martin Casado on why we shouldn't fear an AI security apocalypse. Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "summaryShort": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’. An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left h",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-it",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "summaryShort": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?. Anthropic said, \"We expect this approach to be unpopular.\"",
       "tags": [
         "AI"
       ]
