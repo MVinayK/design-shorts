@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-20T17:03:32.796Z",
+  "generatedAt": "2026-12-21T04:51:37.773Z",
   "items": [
+    {
+      "id": "copilot-fusion-optimizes-each-turn-of-an-agentic-coding-task-to-",
+      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-20T18:00:00.000Z",
+      "summaryShort": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs. Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher codi",
+      "tags": [
+        "AI",
+        "Architecture"
+      ]
+    },
     {
       "id": "openai-at-qcon-ai-ny-2026-how-ai-reshapes-organizations",
       "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
@@ -46,47 +58,36 @@
       ]
     },
     {
-      "id": "gitlab-demonstrates-governed-agentic-engineering-across-the-soft",
-      "title": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-18T12:00:00.000Z",
-      "summaryShort": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle. GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, q",
+      "id": "in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "summaryShort": "In India, astrology apps have overtaken dating apps, with a boost from AI. Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "a16z-s-martin-casado-has-been-so-successful-in-ai-he-s-building-",
-      "title": "a16z's Martin Casado has been so successful in AI, he's building his own Westworld",
+      "id": "8216-dune-director-says-8216-there-s-no-ai-in-the-film",
+      "title": "&#8216;Dune' director says &#8216;there’s no AI in the film’",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "publishedAt": "2026-12-20T16:10:00.000Z",
-      "summaryShort": "a16z's Martin Casado has been so successful in AI, he's building his own Westworld. Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it",
+      "sourceUrl": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "publishedAt": "2026-12-20T21:48:42.000Z",
+      "summaryShort": "&#8216;Dune' director says &#8216;there’s no AI in the film’. \"If it replaces human creativity, then there's a problem.\"",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "kathy-hochul-s-veto-looks-like-good-news-for-nyc-surveillance-pr",
-      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "id": "us-senate-passes-new-chip-export-controls",
+      "title": "US Senate passes new chip export controls",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-      "publishedAt": "2026-12-19T21:26:42.000Z",
-      "summaryShort": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban. NYC passed a separate ban on December 12.",
+      "sourceUrl": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "publishedAt": "2026-12-20T21:05:06.000Z",
+      "summaryShort": "US Senate passes new chip export controls. The House could take up the bill on Monday.",
       "tags": [
         "Engineering"
-      ]
-    },
-    {
-      "id": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-control",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "publishedAt": "2026-12-19T20:43:28.000Z",
-      "summaryShort": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’. An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left h",
-      "tags": [
-        "AI"
       ]
     }
   ]
