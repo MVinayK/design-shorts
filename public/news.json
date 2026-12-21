@@ -1,93 +1,93 @@
 {
-  "generatedAt": "2026-12-21T04:51:37.773Z",
+  "generatedAt": "2026-12-21T20:56:11.713Z",
   "items": [
     {
-      "id": "copilot-fusion-optimizes-each-turn-of-an-agentic-coding-task-to-",
-      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+      "id": "java-news-roundup-oracle-cspus-jitnn-jnosql-grails-langchain4j-c",
+      "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-20T18:00:00.000Z",
-      "summaryShort": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs. Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher codi",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-21T18:20:00.000Z",
+      "summaryShort": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia. This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Co",
       "tags": [
-        "AI",
-        "Architecture"
+        "Engineering"
       ]
     },
     {
-      "id": "openai-at-qcon-ai-ny-2026-how-ai-reshapes-organizations",
-      "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+      "id": "storybook-releases-version-11-with-agent-skills-csf-4-factories-",
+      "title": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-19T14:17:00.000Z",
-      "summaryShort": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations. At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-21T15:39:00.000Z",
+      "summaryShort": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI. Chromatic has released Storybook 11, which adds support for AI coding agents.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "cloudflare-introduces-spending-limits-for-workers-and-durable-ob",
-      "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+      "id": "pinterest-rebuilds-guardian-abuse-platform-reducing-indexed-data",
+      "title": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-19T10:29:00.000Z",
-      "summaryShort": "Cloudflare Introduces Spending Limits for Workers and Durable Objects. Cloudflare has recently introduced Spend Management in beta, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-21T14:36:00.000Z",
+      "summaryShort": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns. Pinterest has rebuilt Guardian, its real-time abuse detection platform, replacing a monolithic architecture with independent execution paths for",
       "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "aws-simplifies-hive-to-iceberg-migration-with-managed-s3-tables-",
+      "title": "AWS Simplifies Hive-to-Iceberg Migration with Managed S3 Tables Capability",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "summaryShort": "AWS Simplifies Hive-to-Iceberg Migration with Managed S3 Tables Capability. Amazon Web Services (AWS) is making it easier for organisations to modernise existing data lakes by introducing managed migration of Apache Hive tables to Apache Ic",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "what-can-we-do-to-stay-human-in-the-age-of-ai",
+      "title": "What Can We Do to Stay Human in the Age of AI",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/human-age-AI-leaders/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-21T11:19:00.000Z",
+      "summaryShort": "What Can We Do to Stay Human in the Age of AI. LLMs, agentic coding, vibe coding, AI: they bring incredible democratizing opportunities to us.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "google-blames-8216-editorial-lapse-for-deleted-blog-post-on-ai-s",
+      "title": "Google blames &#8216;editorial lapse' for deleted blog post on AI search and traffic declines",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "publishedAt": "2026-12-21T20:14:47.000Z",
+      "summaryShort": "Google blames &#8216;editorial lapse' for deleted blog post on AI search and traffic declines. The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "tags": [
+        "AI",
         "Cloud"
       ]
     },
     {
-      "id": "qcon-ai-ny-2026-when-software-becomes-a-user-identity-and-author",
-      "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-18T16:18:00.000Z",
-      "summaryShort": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production. At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authenticat",
+      "id": "anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-s",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "publishedAt": "2026-12-21T19:30:00.000Z",
+      "summaryShort": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills. Pricing will remain the same for both models.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "linkedin-uses-database-pin-to-preserve-consistency-during-live-d",
-      "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-18T14:16:00.000Z",
-      "summaryShort": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations. LinkedIn introduced Database Pin, a per-entity routing mechanism for migrating financial systems from Oracle to MySQL without downtime.",
-      "tags": [
-        "Databases"
-      ]
-    },
-    {
-      "id": "in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "id": "another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "publishedAt": "2026-12-21T01:00:00.000Z",
-      "summaryShort": "In India, astrology apps have overtaken dating apps, with a boost from AI. Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "publishedAt": "2026-12-21T18:13:37.000Z",
+      "summaryShort": "Another AI employee leaves Google over frontier pacing concerns. Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development",
       "tags": [
         "AI"
-      ]
-    },
-    {
-      "id": "8216-dune-director-says-8216-there-s-no-ai-in-the-film",
-      "title": "&#8216;Dune' director says &#8216;there’s no AI in the film’",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "publishedAt": "2026-12-20T21:48:42.000Z",
-      "summaryShort": "&#8216;Dune' director says &#8216;there’s no AI in the film’. \"If it replaces human creativity, then there's a problem.\"",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "us-senate-passes-new-chip-export-controls",
-      "title": "US Senate passes new chip export controls",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "publishedAt": "2026-12-20T21:05:06.000Z",
-      "summaryShort": "US Senate passes new chip export controls. The House could take up the bill on Monday.",
-      "tags": [
-        "Engineering"
       ]
     }
   ]
