@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-21T20:56:11.713Z",
+  "generatedAt": "2026-12-22T06:06:22.200Z",
   "items": [
+    {
+      "id": "groundcover-launches-investigations-for-on-call-engineers-and-ai",
+      "title": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-21T22:12:00.000Z",
+      "summaryShort": "groundcover Launches Investigations for On-Call Engineers and AI Agents. groundcover Investigations gives on-call engineers and AI agents a shared record of production incidents.",
+      "tags": [
+        "AI"
+      ]
+    },
     {
       "id": "java-news-roundup-oracle-cspus-jitnn-jnosql-grails-langchain4j-c",
       "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
@@ -46,48 +57,36 @@
       ]
     },
     {
-      "id": "what-can-we-do-to-stay-human-in-the-age-of-ai",
-      "title": "What Can We Do to Stay Human in the Age of AI",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/human-age-AI-leaders/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-21T11:19:00.000Z",
-      "summaryShort": "What Can We Do to Stay Human in the Age of AI. LLMs, agentic coding, vibe coding, AI: they bring incredible democratizing opportunities to us.",
+      "id": "microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crisis",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "publishedAt": "2026-12-21T21:55:48.000Z",
+      "summaryShort": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it. In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crise",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "google-blames-8216-editorial-lapse-for-deleted-blog-post-on-ai-s",
-      "title": "Google blames &#8216;editorial lapse' for deleted blog post on AI search and traffic declines",
+      "id": "this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favo",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "publishedAt": "2026-12-21T20:14:47.000Z",
-      "summaryShort": "Google blames &#8216;editorial lapse' for deleted blog post on AI search and traffic declines. The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "publishedAt": "2026-12-21T21:46:02.000Z",
+      "summaryShort": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory. Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
       "tags": [
-        "AI",
-        "Cloud"
+        "Engineering"
       ]
     },
     {
-      "id": "anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-s",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "id": "less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-dec",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "publishedAt": "2026-12-21T19:30:00.000Z",
-      "summaryShort": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills. Pricing will remain the same for both models.",
+      "sourceUrl": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "publishedAt": "2026-12-21T21:41:00.000Z",
+      "summaryShort": "Less diligence, smaller stakes — how VC has changed in the last decade. VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be wort",
       "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "another-ai-employee-leaves-google-over-frontier-pacing-concerns",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "publishedAt": "2026-12-21T18:13:37.000Z",
-      "summaryShort": "Another AI employee leaves Google over frontier pacing concerns. Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development",
-      "tags": [
-        "AI"
+        "Engineering"
       ]
     }
   ]
