@@ -1,90 +1,90 @@
 {
-  "generatedAt": "2026-12-22T06:06:22.200Z",
+  "generatedAt": "2026-12-22T18:58:35.348Z",
   "items": [
     {
-      "id": "groundcover-launches-investigations-for-on-call-engineers-and-ai",
-      "title": "groundcover Launches Investigations for On-Call Engineers and AI Agents",
+      "id": "anthropic-scales-code-review-with-outcome-driven-policies-cuttin",
+      "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-21T22:12:00.000Z",
-      "summaryShort": "groundcover Launches Investigations for On-Call Engineers and AI Agents. groundcover Investigations gives on-call engineers and AI agents a shared record of production incidents.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-22T14:14:00.000Z",
+      "summaryShort": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds. Anthropic redesigned code review after pull request volume surged.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "java-news-roundup-oracle-cspus-jitnn-jnosql-grails-langchain4j-c",
-      "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
+      "id": "strands-evals-harness-optimization-improves-agent-success-rates-",
+      "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-21T18:20:00.000Z",
-      "summaryShort": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia. This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Co",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "summaryShort": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage. AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target obje",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "storybook-releases-version-11-with-agent-skills-csf-4-factories-",
-      "title": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI",
+      "id": "article-ai-assisted-discovery-of-legacy-systems-recovering-busin",
+      "title": "Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-21T15:39:00.000Z",
-      "summaryShort": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI. Chromatic has released Storybook 11, which adds support for AI coding agents.",
+      "sourceUrl": "https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-22T09:00:00.000Z",
+      "summaryShort": "Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz. Modernizing legacy systems starts with discovery - and AI agents can speed it up without replacing human judgment.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "pinterest-rebuilds-guardian-abuse-platform-reducing-indexed-data",
-      "title": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
+      "id": "inside-honeycomb-s-move-from-lambda-functions-to-managed-instanc",
+      "title": "Inside Honeycomb's Move From Lambda Functions to Managed Instances",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-21T14:36:00.000Z",
-      "summaryShort": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns. Pinterest has rebuilt Guardian, its real-time abuse detection platform, replacing a monolithic architecture with independent execution paths for",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-22T09:00:00.000Z",
+      "summaryShort": "Inside Honeycomb's Move From Lambda Functions to Managed Instances. Honeycomb, the observability vendor, has published an account of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which runs ",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "aws-simplifies-hive-to-iceberg-migration-with-managed-s3-tables-",
-      "title": "AWS Simplifies Hive-to-Iceberg Migration with Managed S3 Tables Capability",
+      "id": "chrome-157-ships-html-in-canvas-letting-live-dom-render-inside-2",
+      "title": "Chrome 157 Ships HTML-in-Canvas: Letting Live DOM Render Inside 2D, WebGL and WebGPU Scenes",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-21T12:00:00.000Z",
-      "summaryShort": "AWS Simplifies Hive-to-Iceberg Migration with Managed S3 Tables Capability. Amazon Web Services (AWS) is making it easier for organisations to modernise existing data lakes by introducing managed migration of Apache Hive tables to Apache Ic",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-22T08:23:00.000Z",
+      "summaryShort": "Chrome 157 Ships HTML-in-Canvas: Letting Live DOM Render Inside 2D, WebGL and WebGPU Scenes. Chrome 157 ships the HTML-in-Canvas API by default, letting developers draw live, interactive HTML inside canvas elements in 2D, WebGL and WebGPU.",
       "tags": [
-        "Engineering"
+        "Architecture"
       ]
     },
     {
-      "id": "microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crisis",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "id": "uber-and-weride-expand-self-driving-vehicle-partnership-to-londo",
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "publishedAt": "2026-12-21T21:55:48.000Z",
-      "summaryShort": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it. In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crise",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "publishedAt": "2026-12-22T17:21:13.000Z",
+      "summaryShort": "Uber and WeRide expand self-driving vehicle partnership to London. WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "publishedAt": "2026-12-22T16:41:50.000Z",
+      "summaryShort": "Cognition brings its AI coding agent Devin to iPhone and iPad. Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favo",
-      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "id": "ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safe",
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-      "publishedAt": "2026-12-21T21:46:02.000Z",
-      "summaryShort": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory. Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-dec",
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-      "publishedAt": "2026-12-21T21:41:00.000Z",
-      "summaryShort": "Less diligence, smaller stakes — how VC has changed in the last decade. VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be wort",
+      "sourceUrl": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "publishedAt": "2026-12-22T16:36:21.000Z",
+      "summaryShort": "FTC sues Roblox for allegedly deceiving parents about child safety. The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual ",
       "tags": [
         "Engineering"
       ]
