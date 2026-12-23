@@ -1,90 +1,91 @@
 {
-  "generatedAt": "2026-12-23T05:29:33.269Z",
+  "generatedAt": "2026-12-23T18:51:01.889Z",
   "items": [
     {
-      "id": "anthropic-scales-code-review-with-outcome-driven-policies-cuttin",
-      "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
+      "id": "anthropic-shifts-claude-code-best-practices-from-prompt-tuning-t",
+      "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-22T14:14:00.000Z",
-      "summaryShort": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds. Anthropic redesigned code review after pull request volume surged.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "strands-evals-harness-optimization-improves-agent-success-rates-",
-      "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-22T13:00:00.000Z",
-      "summaryShort": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage. AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target obje",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-23T12:12:00.000Z",
+      "summaryShort": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls. Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verificatio",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "article-ai-assisted-discovery-of-legacy-systems-recovering-busin",
-      "title": "Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz",
+      "id": "presentation-from-chaos-to-clarity-modern-sbom-practices-that-ac",
+      "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-22T09:00:00.000Z",
-      "summaryShort": "Article: AI-Assisted Discovery of Legacy Systems: Recovering Business Context and System Structure in Apache OFBiz. Modernizing legacy systems starts with discovery - and AI agents can speed it up without replacing human judgment.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "inside-honeycomb-s-move-from-lambda-functions-to-managed-instanc",
-      "title": "Inside Honeycomb's Move From Lambda Functions to Managed Instances",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-22T09:00:00.000Z",
-      "summaryShort": "Inside Honeycomb's Move From Lambda Functions to Managed Instances. Honeycomb, the observability vendor, has published an account of moving the bulk of its query compute from AWS Lambda Functions to AWS Lambda Managed Instances, which runs ",
+      "sourceUrl": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-23T11:00:00.000Z",
+      "summaryShort": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work. Viktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "chrome-157-ships-html-in-canvas-letting-live-dom-render-inside-2",
-      "title": "Chrome 157 Ships HTML-in-Canvas: Letting Live DOM Render Inside 2D, WebGL and WebGPU Scenes",
+      "id": "article-your-evals-are-lying-to-you-debugging-llm-as-judge-and-r",
+      "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-22T08:23:00.000Z",
-      "summaryShort": "Chrome 157 Ships HTML-in-Canvas: Letting Live DOM Render Inside 2D, WebGL and WebGPU Scenes. Chrome 157 ships the HTML-in-Canvas API by default, letting developers draw live, interactive HTML inside canvas elements in 2D, WebGL and WebGPU.",
-      "tags": [
-        "Architecture"
-      ]
-    },
-    {
-      "id": "friend-s-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "publishedAt": "2026-12-22T21:13:30.000Z",
-      "summaryShort": "Friend’s AI pendant now does errands — for a whopping $999 a month. The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "sourceUrl": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-23T09:00:00.000Z",
+      "summaryShort": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship. As software development teams start to leverage AI software factories, how fast code gets written stops being the problem.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "ai-agents-are-asking-questions-about-their-consciousness",
-      "title": "AI agents are asking questions about their consciousness",
+      "id": "hashicorp-suspends-hcp-terraform-after-ci-credential-theft",
+      "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-23T09:00:00.000Z",
+      "summaryShort": "HashiCorp Suspends HCP Terraform After CI Credential Theft. Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute",
+      "tags": [
+        "Cloud"
+      ]
+    },
+    {
+      "id": "node-js-27-alpha-first-release-under-new-annual-cadence-with-v8-",
+      "title": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-23T07:21:00.000Z",
+      "summaryShort": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features. Node.js 27.0.0-alpha.0.0.0 is the first Alpha under a new annual release cadence.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "palo-alto-networks-to-acquire-terra-security-to-tackle-ai-securi",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "publishedAt": "2026-12-22T20:43:51.000Z",
-      "summaryShort": "AI agents are asking questions about their consciousness. AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "publishedAt": "2026-12-23T18:12:10.000Z",
+      "summaryShort": "Palo Alto Networks to acquire Terra Security to tackle AI security threats. Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "spacex-recovered-starship-and-its-booster-together-for-the-first",
-      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "id": "cloudflare-reports-3-000-jump-in-cyberattack-response-calls-in-d",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-      "publishedAt": "2026-12-22T20:30:12.000Z",
-      "summaryShort": "SpaceX recovered Starship and its booster together for the first time. SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "summaryShort": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weakne",
+      "tags": [
+        "AI",
+        "Cloud"
+      ]
+    },
+    {
+      "id": "inside-lucid-s-factory-where-luxury-evs-and-robotaxis-are-born-s",
+      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "publishedAt": "2026-12-23T14:24:32.000Z",
+      "summaryShort": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side. The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
       "tags": [
         "Engineering"
       ]
