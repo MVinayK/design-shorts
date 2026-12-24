@@ -1,92 +1,92 @@
 {
-  "generatedAt": "2026-12-24T05:33:02.717Z",
+  "generatedAt": "2026-12-24T18:30:43.655Z",
   "items": [
     {
-      "id": "qcon-ai-ny-2026-from-one-agent-to-a-software-factory-scaling-ai-",
-      "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+      "id": "hashicorp-connects-terraform-and-ibm-concert-to-turn-infrastruct",
+      "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-23T22:00:00.000Z",
-      "summaryShort": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org. Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "summaryShort": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action. HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, ve",
+      "tags": [
+        "Cloud"
+      ]
+    },
+    {
+      "id": "testing-ai-systems-same-techniques-on-a-different-landscape",
+      "title": "Testing AI Systems: Same Techniques on a Different Landscape",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-24T11:42:00.000Z",
+      "summaryShort": "Testing AI Systems: Same Techniques on a Different Landscape. Testing is about looking for information to reduce uncertainty.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "exact-an-ai-native-language-and-framework-to-build-native-cross-",
-      "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+      "id": "article-infoq-software-architecture-and-design-trends-report-202",
+      "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-23T21:00:00.000Z",
-      "summaryShort": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps. Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Andr",
+      "sourceUrl": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-24T11:00:00.000Z",
+      "summaryShort": "Article: InfoQ Software Architecture and Design Trends Report - 2026. InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "anthropic-shifts-claude-code-best-practices-from-prompt-tuning-t",
-      "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
+      "id": "microsoft-ships-winapp-cli-0-9-with-devtools-and-hot-reload-for-",
+      "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-23T12:12:00.000Z",
-      "summaryShort": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls. Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verificatio",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-24T09:46:00.000Z",
+      "summaryShort": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor. Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "presentation-from-chaos-to-clarity-modern-sbom-practices-that-ac",
-      "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
+      "id": "skullet-a-new-open-source-library-for-smart-skeleton-states-acro",
+      "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-23T11:00:00.000Z",
-      "summaryShort": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work. Viktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-24T07:19:00.000Z",
+      "summaryShort": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte. Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "article-your-evals-are-lying-to-you-debugging-llm-as-judge-and-r",
-      "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-23T09:00:00.000Z",
-      "summaryShort": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship. As software development teams start to leverage AI software factories, how fast code gets written stops being the problem.",
+      "id": "maven-pet-tracks-your-dog-s-vitals-so-you-can-chew-them-over-wit",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "publishedAt": "2026-12-24T16:38:02.000Z",
+      "summaryShort": "Maven Pet tracks your dog’s vitals so you can chew them over with AI. Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "sam-altman-proposes-a-new-federal-agency-says-ai-safety-8216-req",
-      "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government'",
+      "id": "why-tech-made-us-feel-insane-this-year",
+      "title": "Why tech made us feel insane this year",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "publishedAt": "2026-12-23T22:19:38.000Z",
-      "summaryShort": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government'. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "publishedAt": "2026-12-24T16:01:28.000Z",
+      "summaryShort": "Why tech made us feel insane this year. The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "tesla-delivers-its-first-cybercab-to-a-private-customer",
-      "title": "Tesla delivers its first Cybercab to a private customer",
+      "id": "roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "publishedAt": "2026-12-23T19:27:01.000Z",
-      "summaryShort": "Tesla delivers its first Cybercab to a private customer. The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into wheth",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "publishedAt": "2026-12-24T15:40:17.000Z",
+      "summaryShort": "Roblox to pay $75M to settle Texas child safety lawsuit. Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
       "tags": [
         "Engineering"
-      ]
-    },
-    {
-      "id": "inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "publishedAt": "2026-12-23T18:51:10.000Z",
-      "summaryShort": "Inside Anthropic, AI agents run the show and humans try to catch up. Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports f",
-      "tags": [
-        "AI"
       ]
     }
   ]
