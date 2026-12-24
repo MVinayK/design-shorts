@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2026-12-23T18:51:01.889Z",
+  "generatedAt": "2026-12-24T05:33:02.717Z",
   "items": [
+    {
+      "id": "qcon-ai-ny-2026-from-one-agent-to-a-software-factory-scaling-ai-",
+      "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-23T22:00:00.000Z",
+      "summaryShort": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org. Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "exact-an-ai-native-language-and-framework-to-build-native-cross-",
+      "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-23T21:00:00.000Z",
+      "summaryShort": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps. Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Andr",
+      "tags": [
+        "AI"
+      ]
+    },
     {
       "id": "anthropic-shifts-claude-code-best-practices-from-prompt-tuning-t",
       "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
@@ -35,59 +57,36 @@
       ]
     },
     {
-      "id": "hashicorp-suspends-hcp-terraform-after-ci-credential-theft",
-      "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-23T09:00:00.000Z",
-      "summaryShort": "HashiCorp Suspends HCP Terraform After CI Credential Theft. Compromised HashiCorp automation accounts were used to run credential-stealing code, exposing release-signing keys, cloud credentials and other secrets used to build and distribute",
-      "tags": [
-        "Cloud"
-      ]
-    },
-    {
-      "id": "node-js-27-alpha-first-release-under-new-annual-cadence-with-v8-",
-      "title": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-23T07:21:00.000Z",
-      "summaryShort": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features. Node.js 27.0.0-alpha.0.0.0 is the first Alpha under a new annual release cadence.",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "palo-alto-networks-to-acquire-terra-security-to-tackle-ai-securi",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "id": "sam-altman-proposes-a-new-federal-agency-says-ai-safety-8216-req",
+      "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government'",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "publishedAt": "2026-12-23T18:12:10.000Z",
-      "summaryShort": "Palo Alto Networks to acquire Terra Security to tackle AI security threats. Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "publishedAt": "2026-12-23T22:19:38.000Z",
+      "summaryShort": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government'. \"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "cloudflare-reports-3-000-jump-in-cyberattack-response-calls-in-d",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "id": "tesla-delivers-its-first-cybercab-to-a-private-customer",
+      "title": "Tesla delivers its first Cybercab to a private customer",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "publishedAt": "2026-12-23T16:43:29.000Z",
-      "summaryShort": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off. AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weakne",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "publishedAt": "2026-12-23T19:27:01.000Z",
+      "summaryShort": "Tesla delivers its first Cybercab to a private customer. The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into wheth",
       "tags": [
-        "AI",
-        "Cloud"
+        "Engineering"
       ]
     },
     {
-      "id": "inside-lucid-s-factory-where-luxury-evs-and-robotaxis-are-born-s",
-      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
+      "id": "inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-      "publishedAt": "2026-12-23T14:24:32.000Z",
-      "summaryShort": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side. The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "publishedAt": "2026-12-23T18:51:10.000Z",
+      "summaryShort": "Inside Anthropic, AI agents run the show and humans try to catch up. Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports f",
       "tags": [
-        "Engineering"
+        "AI"
       ]
     }
   ]
