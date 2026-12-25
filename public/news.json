@@ -1,6 +1,40 @@
 {
-  "generatedAt": "2026-12-25T05:19:58.471Z",
+  "generatedAt": "2026-12-25T18:32:10.776Z",
   "items": [
+    {
+      "id": "presentation-all-tech-debt-is-not-created-equal",
+      "title": "Presentation: All Tech Debt is NOT Created Equal",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "summaryShort": "Presentation: All Tech Debt is NOT Created Equal. Joy Ebertz explains how senior engineers and architects can prioritize technical debt without striving for costly perfection.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "aws-previews-database-cluster-groups-for-aurora-mysql-and-postgr",
+      "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-25T07:09:00.000Z",
+      "summaryShort": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL. AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single grou",
+      "tags": [
+        "Databases"
+      ]
+    },
+    {
+      "id": "hardwood-1-1-evolves-the-ai-native-parquet-reader-into-a-paralle",
+      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-25T06:06:00.000Z",
+      "summaryShort": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage. Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader.",
+      "tags": [
+        "AI",
+        "Databases"
+      ]
+    },
     {
       "id": "openfrognano-4b-is-a-tiny-coding-agents-built-using-loop-rl-that",
       "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
@@ -21,39 +55,6 @@
       "summaryShort": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action. HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, ve",
       "tags": [
         "Cloud"
-      ]
-    },
-    {
-      "id": "testing-ai-systems-same-techniques-on-a-different-landscape",
-      "title": "Testing AI Systems: Same Techniques on a Different Landscape",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/testing-AI-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-24T11:42:00.000Z",
-      "summaryShort": "Testing AI Systems: Same Techniques on a Different Landscape. Testing is about looking for information to reduce uncertainty.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "article-infoq-software-architecture-and-design-trends-report-202",
-      "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "summaryShort": "Article: InfoQ Software Architecture and Design Trends Report - 2026. InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "microsoft-ships-winapp-cli-0-9-with-devtools-and-hot-reload-for-",
-      "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-24T09:46:00.000Z",
-      "summaryShort": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor. Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview.",
-      "tags": [
-        "Engineering"
       ]
     },
     {
