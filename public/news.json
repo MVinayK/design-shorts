@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-24T18:30:43.655Z",
+  "generatedAt": "2026-12-25T05:19:58.471Z",
   "items": [
+    {
+      "id": "openfrognano-4b-is-a-tiny-coding-agents-built-using-loop-rl-that",
+      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-24T21:00:00.000Z",
+      "summaryShort": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio. OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4.",
+      "tags": [
+        "Engineering"
+      ]
+    },
     {
       "id": "hashicorp-connects-terraform-and-ibm-concert-to-turn-infrastruct",
       "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
@@ -46,14 +57,14 @@
       ]
     },
     {
-      "id": "skullet-a-new-open-source-library-for-smart-skeleton-states-acro",
-      "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-24T07:19:00.000Z",
-      "summaryShort": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte. Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically.",
+      "id": "in-defense-of-openai-s-anti-capitalist-poet-ai-agents",
+      "title": "In defense of OpenAI's anti-capitalist poet AI agents",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "summaryShort": "In defense of OpenAI's anti-capitalist poet AI agents. These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work",
       "tags": [
-        "Engineering"
+        "AI"
       ]
     },
     {
@@ -76,17 +87,6 @@
       "summaryShort": "Why tech made us feel insane this year. The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "tags": [
         "AI"
-      ]
-    },
-    {
-      "id": "roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "publishedAt": "2026-12-24T15:40:17.000Z",
-      "summaryShort": "Roblox to pay $75M to settle Texas child safety lawsuit. Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "tags": [
-        "Engineering"
       ]
     }
   ]
