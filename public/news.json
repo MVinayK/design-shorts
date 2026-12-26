@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:32:10.776Z",
+  "generatedAt": "2026-12-26T05:17:03.406Z",
   "items": [
     {
       "id": "presentation-all-tech-debt-is-not-created-equal",
@@ -36,12 +36,12 @@
       ]
     },
     {
-      "id": "openfrognano-4b-is-a-tiny-coding-agents-built-using-loop-rl-that",
-      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "id": "openfrognano-4b-is-a-tiny-coding-agents-built-using-loop-rl-outp",
+      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation",
       "sourceName": "InfoQ",
       "sourceUrl": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "publishedAt": "2026-12-24T21:00:00.000Z",
-      "summaryShort": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio. OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4.",
+      "summaryShort": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation. OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4.",
       "tags": [
         "Engineering"
       ]
@@ -58,34 +58,34 @@
       ]
     },
     {
+      "id": "a-look-back-at-the-european-unicorns-of-2026",
+      "title": "A look back at the European unicorns of 2026",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "publishedAt": "2026-12-25T23:45:00.000Z",
+      "summaryShort": "A look back at the European unicorns of 2026. 57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "summaryShort": "2026 was the year AI pace-quitting became a thing. Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superint",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
       "id": "in-defense-of-openai-s-anti-capitalist-poet-ai-agents",
       "title": "In defense of OpenAI's anti-capitalist poet AI agents",
       "sourceName": "TechCrunch",
       "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "publishedAt": "2026-12-24T22:32:42.000Z",
       "summaryShort": "In defense of OpenAI's anti-capitalist poet AI agents. These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "maven-pet-tracks-your-dog-s-vitals-so-you-can-chew-them-over-wit",
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "publishedAt": "2026-12-24T16:38:02.000Z",
-      "summaryShort": "Maven Pet tracks your dog’s vitals so you can chew them over with AI. Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "why-tech-made-us-feel-insane-this-year",
-      "title": "Why tech made us feel insane this year",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "publishedAt": "2026-12-24T16:01:28.000Z",
-      "summaryShort": "Why tech made us feel insane this year. The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "tags": [
         "AI"
       ]
