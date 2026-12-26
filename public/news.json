@@ -1,6 +1,40 @@
 {
-  "generatedAt": "2026-12-26T05:17:03.406Z",
+  "generatedAt": "2026-12-26T17:30:47.643Z",
   "items": [
+    {
+      "id": "cloudflare-infire-is-a-rust-inference-engine-designed-for-more-e",
+      "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "summaryShort": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization. Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs",
+      "tags": [
+        "AI",
+        "Cloud"
+      ]
+    },
+    {
+      "id": "cloudflare-radar-2026-bots-outnumber-humans-claude-tops-agentic-",
+      "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-26T07:07:00.000Z",
+      "summaryShort": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%. Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network.",
+      "tags": [
+        "Cloud"
+      ]
+    },
+    {
+      "id": "aws-introduces-usage-based-ebs-storage-and-multi-az-volumes",
+      "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-26T05:09:00.000Z",
+      "summaryShort": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes. AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing stora",
+      "tags": [
+        "Databases"
+      ]
+    },
     {
       "id": "presentation-all-tech-debt-is-not-created-equal",
       "title": "Presentation: All Tech Debt is NOT Created Equal",
@@ -24,37 +58,25 @@
       ]
     },
     {
-      "id": "hardwood-1-1-evolves-the-ai-native-parquet-reader-into-a-paralle",
-      "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-25T06:06:00.000Z",
-      "summaryShort": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage. Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader.",
-      "tags": [
-        "AI",
-        "Databases"
-      ]
-    },
-    {
-      "id": "openfrognano-4b-is-a-tiny-coding-agents-built-using-loop-rl-outp",
-      "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-24T21:00:00.000Z",
-      "summaryShort": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation. OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4.",
+      "id": "the-17-top-automotive-transportation-space-and-defense-tech-star",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "publishedAt": "2026-12-26T16:00:00.000Z",
+      "summaryShort": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield. Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "hashicorp-connects-terraform-and-ibm-concert-to-turn-infrastruct",
-      "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-24T12:00:00.000Z",
-      "summaryShort": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action. HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, ve",
+      "id": "the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-s",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "publishedAt": "2026-12-26T15:00:00.000Z",
+      "summaryShort": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield. Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
       "tags": [
-        "Cloud"
+        "Engineering"
       ]
     },
     {
@@ -66,28 +88,6 @@
       "summaryShort": "A look back at the European unicorns of 2026. 57 new unicorns were born out of Europe in 2026 — more than one a week.",
       "tags": [
         "Engineering"
-      ]
-    },
-    {
-      "id": "2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "publishedAt": "2026-12-25T23:25:29.000Z",
-      "summaryShort": "2026 was the year AI pace-quitting became a thing. Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superint",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "in-defense-of-openai-s-anti-capitalist-poet-ai-agents",
-      "title": "In defense of OpenAI's anti-capitalist poet AI agents",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "publishedAt": "2026-12-24T22:32:42.000Z",
-      "summaryShort": "In defense of OpenAI's anti-capitalist poet AI agents. These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work",
-      "tags": [
-        "AI"
       ]
     }
   ]
