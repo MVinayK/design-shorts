@@ -1,6 +1,29 @@
 {
-  "generatedAt": "2026-12-26T17:30:47.643Z",
+  "generatedAt": "2026-12-27T05:02:38.356Z",
   "items": [
+    {
+      "id": "evil-martians-study-finds-static-types-do-not-help-agents-solve-",
+      "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-27T00:40:00.000Z",
+      "summaryShort": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems. Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass ra",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "netflix-at-qcon-ai-ny-2026-one-infrastructure-every-model",
+      "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-26T20:19:00.000Z",
+      "summaryShort": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model. At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second ",
+      "tags": [
+        "AI",
+        "Cloud"
+      ]
+    },
     {
       "id": "cloudflare-infire-is-a-rust-inference-engine-designed-for-more-e",
       "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
@@ -36,58 +59,36 @@
       ]
     },
     {
-      "id": "presentation-all-tech-debt-is-not-created-equal",
-      "title": "Presentation: All Tech Debt is NOT Created Equal",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-25T11:00:00.000Z",
-      "summaryShort": "Presentation: All Tech Debt is NOT Created Equal. Joy Ebertz explains how senior engineers and architects can prioritize technical debt without striving for costly perfection.",
+      "id": "north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-socia",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "summaryShort": "North Korean crypto hacks are reportedly powered by AI and social engineering. vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers o",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "aws-previews-database-cluster-groups-for-aurora-mysql-and-postgr",
-      "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-25T07:09:00.000Z",
-      "summaryShort": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL. AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single grou",
-      "tags": [
-        "Databases"
-      ]
-    },
-    {
-      "id": "the-17-top-automotive-transportation-space-and-defense-tech-star",
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "id": "it-s-a-tough-time-for-influencers",
+      "title": "It’s a tough time for influencers",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "publishedAt": "2026-12-26T16:00:00.000Z",
-      "summaryShort": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield. Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "publishedAt": "2026-12-26T20:56:38.000Z",
+      "summaryShort": "It’s a tough time for influencers. There’s been a sharp downturn in the financial prospects for most influencers.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-s",
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "id": "study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-p",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "publishedAt": "2026-12-26T15:00:00.000Z",
-      "summaryShort": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield. Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "summaryShort": "Study finds AI chatbots abandon safe medical advice when users push back. While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
       "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "a-look-back-at-the-european-unicorns-of-2026",
-      "title": "A look back at the European unicorns of 2026",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "publishedAt": "2026-12-25T23:45:00.000Z",
-      "summaryShort": "A look back at the European unicorns of 2026. 57 new unicorns were born out of Europe in 2026 — more than one a week.",
-      "tags": [
-        "Engineering"
+        "AI"
       ]
     }
   ]
