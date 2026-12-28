@@ -1,93 +1,92 @@
 {
-  "generatedAt": "2026-12-28T05:36:36.118Z",
+  "generatedAt": "2026-12-28T22:10:57.642Z",
   "items": [
     {
-      "id": "google-enhances-ai-assisted-android-development-with-android-cli",
-      "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+      "id": "java-news-roundup-tomee-11-glassfish-hardwood-multik-jakarta-age",
+      "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-27T19:00:00.000Z",
-      "summaryShort": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates. Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, fr",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-28T19:00:00.000Z",
+      "summaryShort": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey. This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Mul",
       "tags": [
         "AI"
       ]
     },
     {
-      "id": "bend-2-a-new-fast-language-for-llms-with-lean-like-proofs-that-c",
-      "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+      "id": "grab-redesigns-shared-merchant-data-service-to-contain-cascading",
+      "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-27T11:18:00.000Z",
-      "summaryShort": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs. Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-28T14:08:00.000Z",
+      "summaryShort": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures. Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side ",
+      "tags": [
+        "Architecture"
+      ]
+    },
+    {
+      "id": "uber-automates-production-failover-testing-to-strengthen-service",
+      "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "summaryShort": "Uber Automates Production Failover Testing to Strengthen Service Resilience. Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on larg",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "do-you-know-what-claude-installs-on-your-local-machine-while-you",
-      "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+      "id": "designing-ai-interaction-to-foster-creativity-and-help-people-en",
+      "title": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-27T06:06:00.000Z",
-      "summaryShort": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?. Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-28T11:39:00.000Z",
+      "summaryShort": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other. Conversational AI is shifting design from capturing attention to fostering attachment.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "article-infoq-java-trends-report-2026",
+      "title": "Article: InfoQ Java Trends Report 2026",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "summaryShort": "Article: InfoQ Java Trends Report 2026. This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "evil-martians-study-finds-static-types-do-not-help-agents-solve-",
-      "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-27T00:40:00.000Z",
-      "summaryShort": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems. Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass ra",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "netflix-at-qcon-ai-ny-2026-one-infrastructure-every-model",
-      "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-26T20:19:00.000Z",
-      "summaryShort": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model. At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second ",
-      "tags": [
-        "AI",
-        "Cloud"
-      ]
-    },
-    {
-      "id": "trump-warns-republicans-that-chip-export-bill-would-make-attack-",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "id": "can-a-word-guessing-game-keep-ai-under-control",
+      "title": "Can a word-guessing game keep AI under control?",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "publishedAt": "2026-12-27T22:15:00.000Z",
-      "summaryShort": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’. A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, i",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "summaryShort": "Can a word-guessing game keep AI under control?. Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "megaspeed-now-faces-criminal-charges-in-singapore",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "publishedAt": "2026-12-28T21:24:37.000Z",
+      "summaryShort": "Megaspeed now faces criminal charges in Singapore. Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips.",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "tired-of-doomscrolling-try-these-apps-instead",
-      "title": "Tired of doomscrolling? Try these apps instead",
+      "id": "when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "publishedAt": "2026-12-27T22:00:00.000Z",
-      "summaryShort": "Tired of doomscrolling? Try these apps instead.",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "summaryShort": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027. As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succ",
       "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "elizabeth-holmes-has-a-new-legal-team",
-      "title": "Elizabeth Holmes has a new legal team",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-      "publishedAt": "2026-12-27T20:46:37.000Z",
-      "summaryShort": "Elizabeth Holmes has a new legal team. Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-      "tags": [
-        "Engineering"
+        "AI"
       ]
     }
   ]
