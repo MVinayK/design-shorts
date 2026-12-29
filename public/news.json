@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-29T06:36:39.421Z",
+  "generatedAt": "2026-12-29T19:46:19.776Z",
   "items": [
+    {
+      "id": "qcon-ai-new-york-2026-the-future-of-the-engineering-org",
+      "title": "QCon AI New York 2026: The Future of the Engineering Org",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-29T18:06:00.000Z",
+      "summaryShort": "QCon AI New York 2026: The Future of the Engineering Org. At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team s",
+      "tags": [
+        "AI",
+        "Architecture"
+      ]
+    },
+    {
+      "id": "article-feeding-enterprise-knowledge-into-rag-systems-from-confl",
+      "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-29T11:00:00.000Z",
+      "summaryShort": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search. This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-a",
+      "tags": [
+        "AI",
+        "Architecture"
+      ]
+    },
     {
       "id": "lightpanda-1-0-zig-based-headless-browser-targets-ai-agents-and-",
       "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
@@ -18,7 +42,7 @@
       "sourceName": "InfoQ",
       "sourceUrl": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "publishedAt": "2026-12-28T19:00:00.000Z",
-      "summaryShort": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey. This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Mul",
+      "summaryShort": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey. This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; mainte",
       "tags": [
         "AI"
       ]
@@ -35,58 +59,36 @@
       ]
     },
     {
-      "id": "uber-automates-production-failover-testing-to-strengthen-service",
-      "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "summaryShort": "Uber Automates Production Failover Testing to Strengthen Service Resilience. Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on larg",
+      "id": "spacex-made-future-ventures-investors-a-lot-of-money-now-they-wa",
+      "title": "SpaceX made Future Ventures' investors a lot of money. Now they want more.",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "publishedAt": "2026-12-29T19:44:30.000Z",
+      "summaryShort": "SpaceX made Future Ventures' investors a lot of money. Now they want more..",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "designing-ai-interaction-to-foster-creativity-and-help-people-en",
-      "title": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/design-AI-interaction/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-28T11:39:00.000Z",
-      "summaryShort": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other. Conversational AI is shifting design from capturing attention to fostering attachment.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "ai-s-gift-to-workers-in-2027-could-be-more-security-holes-to-pat",
-      "title": "AI's gift to workers in 2027 could be more security holes to patch",
+      "id": "why-nuclear-startups-are-supersizing-their-small-modular-reactor",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "publishedAt": "2026-12-28T22:30:28.000Z",
-      "summaryShort": "AI's gift to workers in 2027 could be more security holes to patch. AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cy",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "can-a-word-guessing-game-keep-ai-under-control",
-      "title": "Can a word-guessing game keep AI under control?",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "publishedAt": "2026-12-28T21:27:00.000Z",
-      "summaryShort": "Can a word-guessing game keep AI under control?. Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "megaspeed-now-faces-criminal-charges-in-singapore",
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "publishedAt": "2026-12-28T21:24:37.000Z",
-      "summaryShort": "Megaspeed now faces criminal charges in Singapore. Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips.",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "publishedAt": "2026-12-29T16:17:00.000Z",
+      "summaryShort": "Why nuclear startups are supersizing their small modular reactors. Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conv",
       "tags": [
         "Engineering"
+      ]
+    },
+    {
+      "id": "nvidia-s-biggest-startup-bets-since-2023-from-ai-labs-to-robots",
+      "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "summaryShort": "Nvidia's biggest startup bets since 2023, from AI labs to robots. Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
+      "tags": [
+        "AI"
       ]
     }
   ]
