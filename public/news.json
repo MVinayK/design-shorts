@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-28T22:10:57.642Z",
+  "generatedAt": "2026-12-29T06:36:39.421Z",
   "items": [
+    {
+      "id": "lightpanda-1-0-zig-based-headless-browser-targets-ai-agents-and-",
+      "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-29T06:03:00.000Z",
+      "summaryShort": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation. Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta.",
+      "tags": [
+        "AI"
+      ]
+    },
     {
       "id": "java-news-roundup-tomee-11-glassfish-hardwood-multik-jakarta-age",
       "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
@@ -46,14 +57,14 @@
       ]
     },
     {
-      "id": "article-infoq-java-trends-report-2026",
-      "title": "Article: InfoQ Java Trends Report 2026",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-28T11:00:00.000Z",
-      "summaryShort": "Article: InfoQ Java Trends Report 2026. This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026.",
+      "id": "ai-s-gift-to-workers-in-2027-could-be-more-security-holes-to-pat",
+      "title": "AI's gift to workers in 2027 could be more security holes to patch",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "summaryShort": "AI's gift to workers in 2027 could be more security holes to patch. AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cy",
       "tags": [
-        "Engineering"
+        "AI"
       ]
     },
     {
@@ -76,17 +87,6 @@
       "summaryShort": "Megaspeed now faces criminal charges in Singapore. Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips.",
       "tags": [
         "Engineering"
-      ]
-    },
-    {
-      "id": "when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "publishedAt": "2026-12-28T20:33:01.000Z",
-      "summaryShort": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027. As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succ",
-      "tags": [
-        "AI"
       ]
     }
   ]
