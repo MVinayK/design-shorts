@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:46:19.776Z",
+  "generatedAt": "2026-12-30T05:41:51.958Z",
   "items": [
     {
       "id": "qcon-ai-new-york-2026-the-future-of-the-engineering-org",
@@ -59,36 +59,36 @@
       ]
     },
     {
-      "id": "spacex-made-future-ventures-investors-a-lot-of-money-now-they-wa",
-      "title": "SpaceX made Future Ventures' investors a lot of money. Now they want more.",
+      "id": "meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-      "publishedAt": "2026-12-29T19:44:30.000Z",
-      "summaryShort": "SpaceX made Future Ventures' investors a lot of money. Now they want more..",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "why-nuclear-startups-are-supersizing-their-small-modular-reactor",
-      "title": "Why nuclear startups are supersizing their small modular reactors",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
-      "publishedAt": "2026-12-29T16:17:00.000Z",
-      "summaryShort": "Why nuclear startups are supersizing their small modular reactors. Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conv",
-      "tags": [
-        "Engineering"
-      ]
-    },
-    {
-      "id": "nvidia-s-biggest-startup-bets-since-2023-from-ai-labs-to-robots",
-      "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "publishedAt": "2026-12-29T16:05:00.000Z",
-      "summaryShort": "Nvidia's biggest startup bets since 2023, from AI labs to robots. Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "summaryShort": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture. If you think anything is private anymore, ask Alexandr Wang how his day is going.",
       "tags": [
         "AI"
+      ]
+    },
+    {
+      "id": "we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "summaryShort": "We dug, we pestered, we published: our favorite scoops of 2026. Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "summaryShort": "XPeng CEO says humanoid robots could become more profitable than its cars. XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business withi",
+      "tags": [
+        "Engineering"
       ]
     }
   ]
