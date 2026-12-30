@@ -1,92 +1,91 @@
 {
-  "generatedAt": "2026-12-30T05:41:51.958Z",
+  "generatedAt": "2026-12-30T19:15:14.671Z",
   "items": [
     {
-      "id": "qcon-ai-new-york-2026-the-future-of-the-engineering-org",
-      "title": "QCon AI New York 2026: The Future of the Engineering Org",
+      "id": "uber-migrates-its-huge-data-lake-to-the-cloud-without-halting-pr",
+      "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-29T18:06:00.000Z",
-      "summaryShort": "QCon AI New York 2026: The Future of the Engineering Org. At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team s",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-30T17:00:00.000Z",
+      "summaryShort": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production. Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operatio",
+      "tags": [
+        "Cloud"
+      ]
+    },
+    {
+      "id": "agoda-simplifies-complex-filter-state-management-with-rsql-in-ur",
+      "title": "Agoda Simplifies Complex Filter State Management with RSQL in URLs",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-30T14:49:00.000Z",
+      "summaryShort": "Agoda Simplifies Complex Filter State Management with RSQL in URLs. Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "presentation-the-rise-of-the-streamhouse-idea-trade-offs-and-evo",
+      "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-30T11:00:00.000Z",
+      "summaryShort": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution. Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture.",
       "tags": [
         "AI",
-        "Architecture"
+        "Databases"
       ]
     },
     {
-      "id": "article-feeding-enterprise-knowledge-into-rag-systems-from-confl",
-      "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+      "id": "article-when-swift-actors-are-not-enough-preventing-stale-result",
+      "title": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-29T11:00:00.000Z",
-      "summaryShort": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search. This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-a",
+      "sourceUrl": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-30T09:00:00.000Z",
+      "summaryShort": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races. In this article, we will examine how to manage asynchronous state update involving shared network requests and late responses.",
       "tags": [
-        "AI",
-        "Architecture"
+        "Engineering"
       ]
     },
     {
-      "id": "lightpanda-1-0-zig-based-headless-browser-targets-ai-agents-and-",
-      "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+      "id": "parcel-3-alpha-full-rust-rewrite-native-plugins-and-100x-cold-bu",
+      "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-29T06:03:00.000Z",
-      "summaryShort": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation. Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-30T07:52:00.000Z",
+      "summaryShort": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup. Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js.",
       "tags": [
-        "AI"
+        "Engineering"
       ]
     },
     {
-      "id": "java-news-roundup-tomee-11-glassfish-hardwood-multik-jakarta-age",
-      "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-28T19:00:00.000Z",
-      "summaryShort": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey. This week's Java roundup for December 21st, 2026, features news highlighting: TomEE JakartaEE API 11; point releases of Hardwood and Multik; mainte",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "grab-redesigns-shared-merchant-data-service-to-contain-cascading",
-      "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-28T14:08:00.000Z",
-      "summaryShort": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures. Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side ",
+      "id": "is-kalshi-stacked-against-the-little-guy",
+      "title": "Is Kalshi stacked against the little guy?",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "publishedAt": "2026-12-30T18:49:46.000Z",
+      "summaryShort": "Is Kalshi stacked against the little guy?. Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
       "tags": [
         "Architecture"
       ]
     },
     {
-      "id": "meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "id": "the-worst-hacks-breaches-and-cyberattacks-of-2026",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "publishedAt": "2026-12-30T00:02:26.000Z",
-      "summaryShort": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture. If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "sourceUrl": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "publishedAt": "2026-12-30T17:05:00.000Z",
+      "summaryShort": "The worst hacks, breaches, and cyberattacks of 2026. From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
       "tags": [
-        "AI"
+        "Cloud"
       ]
     },
     {
-      "id": "we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "id": "geothermal-promises-to-start-reshaping-the-grid-in-2027",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "publishedAt": "2026-12-29T23:23:56.000Z",
-      "summaryShort": "We dug, we pestered, we published: our favorite scoops of 2026. Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "publishedAt": "2026-12-29T20:15:00.000Z",
-      "summaryShort": "XPeng CEO says humanoid robots could become more profitable than its cars. XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business withi",
+      "sourceUrl": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "publishedAt": "2026-12-30T16:45:00.000Z",
+      "summaryShort": "Geothermal promises to start reshaping the grid in 2027. Geothermal power made big strides in the past year, setting it up for a big 2027.",
       "tags": [
         "Engineering"
       ]
