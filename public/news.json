@@ -1,91 +1,90 @@
 {
-  "generatedAt": "2026-12-31T05:43:34.621Z",
+  "generatedAt": "2026-12-31T19:40:29.223Z",
   "items": [
     {
-      "id": "uber-migrates-its-huge-data-lake-to-the-cloud-without-halting-pr",
-      "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+      "id": "rebuilding-paypal-s-chargehound-in-one-week-with-a-coordinated-m",
+      "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-30T17:00:00.000Z",
-      "summaryShort": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production. Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operatio",
-      "tags": [
-        "Cloud"
-      ]
-    },
-    {
-      "id": "agoda-simplifies-complex-filter-state-management-with-rsql-in-ur",
-      "title": "Agoda Simplifies Complex Filter State Management with RSQL in URLs",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-30T14:49:00.000Z",
-      "summaryShort": "Agoda Simplifies Complex Filter State Management with RSQL in URLs. Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-31T17:00:00.000Z",
+      "summaryShort": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow. PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a ",
       "tags": [
         "Engineering"
       ]
     },
     {
-      "id": "presentation-the-rise-of-the-streamhouse-idea-trade-offs-and-evo",
-      "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+      "id": "google-and-harbor-converge-on-atif-v2-0-to-record-ai-agent-traje",
+      "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-30T11:00:00.000Z",
-      "summaryShort": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution. Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-31T15:00:00.000Z",
+      "summaryShort": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses. Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs.",
       "tags": [
-        "AI",
-        "Databases"
+        "AI"
       ]
     },
     {
-      "id": "article-when-swift-actors-are-not-enough-preventing-stale-result",
-      "title": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
+      "id": "testmu-ai-introduces-embody-giving-ai-agents-access-to-real-devi",
+      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-30T09:00:00.000Z",
-      "summaryShort": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races. In this article, we will examine how to manage asynchronous state update involving shared network requests and late responses.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "summaryShort": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops. TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, sim",
       "tags": [
-        "Engineering"
+        "AI"
       ]
     },
     {
-      "id": "parcel-3-alpha-full-rust-rewrite-native-plugins-and-100x-cold-bu",
-      "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+      "id": "how-artificial-intelligence-changes-the-work-of-software-enginee",
+      "title": "How Artificial Intelligence Changes the Work of Software Engineers",
       "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-30T07:52:00.000Z",
-      "summaryShort": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup. Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js.",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-31T11:53:00.000Z",
+      "summaryShort": "How Artificial Intelligence Changes the Work of Software Engineers. Software engineers remain owners of the software that they produce and ship using artificial intelligence.",
       "tags": [
-        "Engineering"
+        "AI"
       ]
     },
     {
-      "id": "is-kalshi-stacked-against-the-little-guy",
-      "title": "Is Kalshi stacked against the little guy?",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-      "publishedAt": "2026-12-30T18:49:46.000Z",
-      "summaryShort": "Is Kalshi stacked against the little guy?. Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "id": "article-building-a-self-service-performance-testing-platform",
+      "title": "Article: Building a Self-Service Performance Testing Platform",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-31T09:00:00.000Z",
+      "summaryShort": "Article: Building a Self-Service Performance Testing Platform. A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs.",
       "tags": [
-        "Architecture"
+        "AI"
       ]
     },
     {
-      "id": "the-worst-hacks-breaches-and-cyberattacks-of-2026",
-      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "id": "ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "title": "AI is coming up with math that even experts find strange",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-      "publishedAt": "2026-12-30T17:05:00.000Z",
-      "summaryShort": "The worst hacks, breaches, and cyberattacks of 2026. From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "sourceUrl": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "summaryShort": "AI is coming up with math that even experts find strange. AI may be coming up with ideas of its own now, including a strange new kind of math.",
       "tags": [
-        "Cloud"
+        "AI"
       ]
     },
     {
-      "id": "geothermal-promises-to-start-reshaping-the-grid-in-2027",
-      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "id": "the-ai-graveyard-a-running-list-of-projects-and-startups-that-di",
+      "title": "The AI graveyard: a running list of projects and startups that didn't make it",
       "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-      "publishedAt": "2026-12-30T16:45:00.000Z",
-      "summaryShort": "Geothermal promises to start reshaping the grid in 2027. Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "sourceUrl": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "summaryShort": "The AI graveyard: a running list of projects and startups that didn't make it. From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "id": "elizabeth-holmes-heads-into-2027-still-fighting-her-conviction",
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "publishedAt": "2026-12-31T18:13:23.000Z",
+      "summaryShort": "Elizabeth Holmes heads into 2027 still fighting her conviction. Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
       "tags": [
         "Engineering"
       ]
