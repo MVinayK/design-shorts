@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2026-12-31T19:40:29.223Z",
+  "generatedAt": "2027-01-01T06:02:35.447Z",
   "items": [
+    {
+      "id": "dbtrail-uses-duckdb-and-parquet-for-postgresql-analytics",
+      "title": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2026-12-31T19:52:00.000Z",
+      "summaryShort": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics. DBTrail has added PostgreSQL support to its open source database reporting tool.",
+      "tags": [
+        "Databases"
+      ]
+    },
     {
       "id": "rebuilding-paypal-s-chargehound-in-one-week-with-a-coordinated-m",
       "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
@@ -46,12 +57,12 @@
       ]
     },
     {
-      "id": "article-building-a-self-service-performance-testing-platform",
-      "title": "Article: Building a Self-Service Performance Testing Platform",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-31T09:00:00.000Z",
-      "summaryShort": "Article: Building a Self-Service Performance Testing Platform. A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs.",
+      "id": "the-government-squeezes-in-one-more-startup-stake-before-2027",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "sourceName": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "publishedAt": "2027-01-01T00:27:13.000Z",
+      "summaryShort": "The government squeezes in one more startup stake before 2027. The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
       "tags": [
         "AI"
       ]
@@ -76,17 +87,6 @@
       "summaryShort": "The AI graveyard: a running list of projects and startups that didn't make it. From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
       "tags": [
         "AI"
-      ]
-    },
-    {
-      "id": "elizabeth-holmes-heads-into-2027-still-fighting-her-conviction",
-      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-      "sourceName": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-      "publishedAt": "2026-12-31T18:13:23.000Z",
-      "summaryShort": "Elizabeth Holmes heads into 2027 still fighting her conviction. Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
-      "tags": [
-        "Engineering"
       ]
     }
   ]
