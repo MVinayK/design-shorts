@@ -1,6 +1,28 @@
 {
-  "generatedAt": "2027-01-01T19:37:50.452Z",
+  "generatedAt": "2027-01-02T05:32:47.875Z",
   "items": [
+    {
+      "id": "rune-an-oss-go-based-native-gpu-accelerated-ide-with-a-contribut",
+      "title": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2027/01/rune-ide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2027-01-02T05:05:00.000Z",
+      "summaryShort": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program. Unstable Build has released Rune, a GPU-accelerated, character-grid IDE written in Go, under the GPLv3.",
+      "tags": [
+        "Engineering"
+      ]
+    },
+    {
+      "id": "presentation-beyond-benchmarks-how-evaluations-ensure-safety-at-",
+      "title": "Presentation: Beyond Benchmarks: How Evaluations Ensure Safety at Scale in LLM Applications",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/presentations/llm-evaluations-healthcare-production/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
+      "summaryShort": "Presentation: Beyond Benchmarks: How Evaluations Ensure Safety at Scale in LLM Applications. Clara Matos explains how to build a robust, eval-driven lifecycle for LLMs in high-stakes healthcare applications.",
+      "tags": [
+        "Engineering"
+      ]
+    },
     {
       "id": "leaderboardcoup-campaign-hijacks-skills-sh-rankings-with-10-000-",
       "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
@@ -32,28 +54,6 @@
       "summaryShort": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow. PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a ",
       "tags": [
         "Engineering"
-      ]
-    },
-    {
-      "id": "google-and-harbor-converge-on-atif-v2-0-to-record-ai-agent-traje",
-      "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-31T15:00:00.000Z",
-      "summaryShort": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses. Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs.",
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "id": "testmu-ai-introduces-embody-giving-ai-agents-access-to-real-devi",
-      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-31T12:00:00.000Z",
-      "summaryShort": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops. TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, sim",
-      "tags": [
-        "AI"
       ]
     },
     {
