@@ -1,6 +1,17 @@
 {
-  "generatedAt": "2027-01-02T05:32:47.875Z",
+  "generatedAt": "2027-01-02T18:02:20.510Z",
   "items": [
+    {
+      "id": "the-official-swift-mcp-sdk-reaches-1-0-and-100-protocol-conforma",
+      "title": "The Official Swift MCP SDK Reaches 1.0 and 100% Protocol Conformance",
+      "sourceName": "InfoQ",
+      "sourceUrl": "https://www.infoq.com/news/2027/01/swift-mcp-sdk-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "publishedAt": "2027-01-02T15:00:00.000Z",
+      "summaryShort": "The Official Swift MCP SDK Reaches 1.0 and 100% Protocol Conformance. The official Swift SDK for the Model Context Protocol (MCP) has reached version 1.0, enabling the creation of MCP servers across all Apple platforms and Linux, as announc",
+      "tags": [
+        "AI"
+      ]
+    },
     {
       "id": "rune-an-oss-go-based-native-gpu-accelerated-ide-with-a-contribut",
       "title": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
@@ -43,17 +54,6 @@
       "summaryShort": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics. DBTrail has added PostgreSQL support to its open source database reporting tool.",
       "tags": [
         "Databases"
-      ]
-    },
-    {
-      "id": "rebuilding-paypal-s-chargehound-in-one-week-with-a-coordinated-m",
-      "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
-      "sourceName": "InfoQ",
-      "sourceUrl": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "publishedAt": "2026-12-31T17:00:00.000Z",
-      "summaryShort": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow. PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product, cutting an estimated 18-month rewrite down to a ",
-      "tags": [
-        "Engineering"
       ]
     },
     {
